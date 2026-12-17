@@ -31,6 +31,9 @@ function woodworking() {
 function resume() {
     window.open("http://jacksonfischer.com/resume/index.html","_self");
 }
+function nationsim() {
+    window.open("http://jacksonfischer.com/nationsim/index.html","_self");
+}
 // function secret() {
 //     window.open("http://x.jacksonfischer.com","_self");
 // }
