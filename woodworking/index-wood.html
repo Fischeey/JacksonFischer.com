@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jackson Fischer</title>
+    <link rel="stylesheet" href = "../style.css">
+    <link rel="stylesheet" href="./style-woodworking.css">
+    <script src="../main.js"></script>
+</head>
+<body  id = "Body" class = "Body" style="display: flex; flex-direction: column; min-height: 100vh; margin: 0;">
+            <div id="Header" class="Header" style="background-color: #9c6644; border-bottom: solid 1px #582f0e;"> 
+        <button onclick="MenuDropdown()" id="Menu-Button" class="Menu-Button" style="border-right: solid 1px #582f0e; width: 320px;"> 
+            <div class="Menu-Dropdown-Button-Div">
+                <svg xmlns="http://www.w3.org/2000/svg" class="Menu-Dropdown-Icon" style="stroke: #582f0e;"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+                <a class="Current-Page-Text" style="position: absolute; color: #582f0e; top: -3px; left: 64px;">Woodworking</a>
+             </div>
+        </button>
+        
+        <a class="Website-Title" onclick="home()" style="position: absolute; color: #582f0e; top: -3px; right: 0;">JacksonFischer.com</a> 
+        <div style="border-right: solid 1px #582f0e;"></div>
+        <div id="MenuDropdown" class="Menu-Dropdown" style="position: absolute; top: 48px; left: 0; margin-top: -310px; width: 320px; background-color: transparent;" >
+            <div id="Dropdown1" class="Dropdown" style="background-color: #ddb892; border-right: solid 1px #582f0e; border-bottom: solid 1px #582f0e;">
+                <button class="Page-Select-Button" onclick="home()">
+                    <div style="float: left;">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="Dash" style="stroke: #582f0e;"><line x1="3" y1="12" x2="21" y2="12"></line></svg>
+                        <a id="Page-Select1" class="Page-Select" style="color: #582f0e;">Home</a>
+                    </div>
+                </button>
+            </div>
+            <div id="Dropdown2" class="Dropdown" style="background-color: #ddb892; border-right: solid 1px #582f0e; border-bottom: solid 1px #582f0e;">
+                <button class="Page-Select-Button" onclick="design()">
+                    <div style="float: left;">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="Dash" style="stroke: #582f0e;"><line x1="3" y1="12" x2="21" y2="12"></line></svg>
+                        <a id="Page-Select2" class="Page-Select" style="color: #582f0e;">3D Design Portfolio</a>
+                    </div>
+                </button>
+            </div>
+            <div id="Dropdown3" class="Dropdown" style="background-color: #ddb892; border-right: solid 1px #582f0e; border-bottom: solid 1px #582f0e;">
+                <button class="Page-Select-Button" onclick="resume()">
+                    <div style="float: left;">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="Dash" style="stroke: #582f0e;"><line x1="3" y1="12" x2="21" y2="12"></line></svg>
+                        <a id="Page-Select3" class="Page-Select" style="color: #582f0e;">Extended Resume</a>
+                    </div>
+                </button>
+            </div>
+            <div id="Dropdown4" class="Dropdown" style="background-color: #ddb892; border-right: solid 1px #582f0e; border-bottom: solid 1px #582f0e; border-radius: 0 0 8px 8px;">
+                <button class="Page-Select-Button" onclick="codingprojects()">
+                    <div style="float: left;">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="Dash" style="stroke: #582f0e;"><line x1="3" y1="12" x2="21" y2="12"></line></svg>
+                        <a id="Page-Select4" class="Page-Select" style="color: #582f0e;">Coding Projects</a>
+                    </div>
+                </button>
+            </div>
+        </div> 
+    </div>
+
+    
+    <div class="mainbody" style="flex: 1;">
+        <br><br> <a class="sectionTitles">woodworking</a>
+        <hr style="  display: block;
+        margin-top: 0.5em;
+        margin-bottom: 0.5em;
+        margin-left: auto;
+        margin-right: auto;
+        border-style: inset;
+        border-width: 1px;">
+        <a class="BodyText">i first started woodworking in highschool and took it for several terms, once i went to college i was unable to in my<br>
+            freshmen year, but this year i have started again. recently i have built a pair of shelves out of walnut and am currently working on a side table
+
+        </a>
+
+
+
+        <br><br> <a class="sectionTitles">desk</a>
+        <hr style="  display: block;
+        margin-top: 0.5em;
+        margin-bottom: 0.5em;
+        margin-left: auto;
+        margin-right: auto;
+        border-style: inset;
+        border-width: 1px;">
+        <img class="bodyImage" src="images/desk woodshop 1.jpg">
+        <img class="bodyImage" src="images/desk woodshop 2.jpg">
+        <a class="BodyText"><br>
+            my desk is my favorite and most impressive project, which i made in my senior year of highschool, its top is a white oak live edge slab<br>
+            and the legs are also made from white oak. the surface of the desk is inlayed with fossilized fish as can be seen in the photos, which<br>
+            i harvested in wyoming. to keep them safe i placed a quarter inch thick piece of clear acrlic on top so the surface of the desk is still smooth<br>
+
+        </a>
+
+        
+        <br><br> <a class="sectionTitles">coffee table</a>
+        <hr style="  display: block;
+        margin-top: 0.5em;
+        margin-bottom: 0.5em;
+        margin-left: auto;
+        margin-right: auto;
+        border-style: inset;
+        border-width: 1px;">
+        <img class="bodyImage" src="images/coffee woodshop.jpg">
+        <img class="bodyImage" src="images/coffee living room.jpg">
+        <a class="BodyText"><br>
+            the coffe table was my first project when i was in my sophmore year, the top is spalted alder, also live edge like the desk, however the leg<br>
+            design is very unique, i based it off the davinchi self supporting bridge design so that it could stand without any screws,  inreality screws<br>
+            used so that it is stable, but it can still stand without them, end the screws are used so that it can be slightly disasembled without tools<br>
+
+        </a>
+
+
+        <br><br> <a class="sectionTitles">gate</a>
+        <hr style="  display: block;
+        margin-top: 0.5em;
+        margin-bottom: 0.5em;
+        margin-left: auto;
+        margin-right: auto;
+        border-style: inset;
+        border-width: 1px;">
+        <img class="bodyImage" src="images/gate.png">
+        <img class="bodyImage" src="images/gate1.jpg">
+        <img class="bodyImage" src="images/gate2.jpg">
+        <a class="BodyText"><br>
+            this gate is a good example of something ive done for lot of projects where i create a mockup in blender to get an idea for which design i want<br>
+            to use, ive also done it for the above desk and coffee table. i made this gate for my home so that we could stop using the metal one<br>
+            pictured to keep my dog out and have a better option
+
+        </a>
+    </div>
+                <footer style="background-color: #9c6644; border-top: solid 1px #582f0e; padding: 10px 24px; font-size: 13px; color: #582f0e; display: flex; justify-content: space-between; align-items: center; width: 100%; box-sizing: border-box; flex-shrink: 0; z-index: 100;">
+        <p style="margin: 0; font-style: italic; color: #582f0e;">This website was created in part with AI code.</p>
+        <div style="display: flex; gap: 12px; align-items: center;">
+            <span style="font-weight: 500; color: #582f0e;">JacksonFischer.com</span>
+            <span>•</span>
+            <a href="mailto:jackson@jacksonfischer.com" style="color: #582f0e; text-decoration: underline;">jackson@jacksonfischer.com</a>
+        </div>
+    </footer>
+</body>
+</html>

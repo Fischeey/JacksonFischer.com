@@ -1,0 +1,62 @@
+:root {
+    --woodworking-background: #ede0d4;
+    --woodworking-surface: #ddb892;
+    --woodworking-text: #582f0e;
+    --woodworking-accent: #9c6644;
+}
+
+.Body {
+    background-color: var(--woodworking-background);
+    color: var(--woodworking-text);
+}
+
+.Header {
+    background-color: var(--woodworking-accent);
+    border-bottom-color: var(--woodworking-text);
+}
+
+.Website-Title,
+.Current-Page-Text,
+.Page-Select {
+    color: var(--woodworking-text);
+}
+
+.Menu-Button {
+    border-right-color: var(--woodworking-text);
+}
+
+.Menu-Dropdown {
+    background-color: var(--woodworking-surface);
+}
+
+.Dropdown {
+    color: var(--woodworking-text);
+    background-color: var(--woodworking-surface);
+    border-right-color: var(--woodworking-text);
+    border-bottom-color: var(--woodworking-text);
+}
+
+.Dash,
+.Menu-Dropdown-Icon {
+    stroke: var(--woodworking-text);
+}
+
+.Page-Select-Button:hover .Page-Select,
+.Menu-Dropdown-Button-Div:hover .Current-Page-Text {
+    color: var(--woodworking-accent) !important;
+}
+
+.Page-Select-Button:hover .Dash,
+.Menu-Dropdown-Button-Div:hover .Menu-Dropdown-Icon {
+    stroke: var(--woodworking-accent);
+}
+
+.mainbody,
+.BodyText,
+.sectionTitles {
+    color: var(--woodworking-text);
+}
+
+.mainbody hr {
+    border-color: var(--woodworking-accent);
+}

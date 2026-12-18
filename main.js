@@ -3,7 +3,7 @@ function MenuDropdown() {
     console.log("menu dropdown")
     if(down){
         console.log("hidden")
-        document.getElementById("MenuDropdown").style.marginTop = "-275px";
+        document.getElementById("MenuDropdown").style.marginTop = "-310px";
        // document.getElementById("MenuDropdown").style.visibility = "hidden";
         down = false;
     } else {
@@ -18,21 +18,24 @@ function MenuDropdown() {
 function home() {
     window.open("http://jacksonfischer.com","_self");
 }
+function codingprojects() {
+    window.open("http://jacksonfischer.com/coding-projects/index-codeproj.html","_self");
+}
 function ficlio() {
-    window.open("http://jacksonfischer.com/ficlio/index.html","_self");
+    window.open("http://jacksonfischer.com/coding-projects/ficlio/index-ficlio.html","_self");
 }
 function design() {
-    window.open("http://jacksonfischer.com/3dDesign/index.html","_self");
+    window.open("http://jacksonfischer.com/3dDesign/index-design.html","_self");
 }
 
 function woodworking() {
-    window.open("http://jacksonfischer.com/woodworking/index.html","_self");
+    window.open("http://jacksonfischer.com/woodworking/index-wood.html","_self");
 }
 function resume() {
-    window.open("http://jacksonfischer.com/resume/index.html","_self");
+    window.open("http://jacksonfischer.com/resume/index-resume.html","_self");
 }
 function nationsim() {
-    window.open("http://jacksonfischer.com/nationsim/index.html","_self");
+    window.open("http://jacksonfischer.com/coding-projects/nation-sim/index-nationsim.html","_self");
 }
 // function secret() {
 //     window.open("http://x.jacksonfischer.com","_self");

@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Jackson Fischer</title>
+    <script>
+      // Only Chromium can run an SVG filter inside backdrop-filter; everyone else gets frosted glass.
+      if (/Chrome\//.test(navigator.userAgent)) document.documentElement.classList.add("liquid");
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@500;600&display=swap" rel="stylesheet" />
+
+    <script type="module" crossorigin src="./main-codeproj.js"></script>
+    <link rel="stylesheet" crossorigin href="./main-codeproj.css">
+    <link rel="stylesheet" href="../style.css">
+    <script src="../main.js"></script>
+  </head>
+    <body id="Body" class="Body" style="background: var(--bg); color: var(--text);">
+    
+      <div id="Header" class="Header glass"> 
+          <button onclick=MenuDropdown() id="Menu-Button" class="Menu-Button" style="border-right: solid 1px var(--glass-edge); width: 320px;"> 
+            <div class="Menu-Dropdown-Button-Div">
+                <svg xmlns="http://www.w3.org/2000/svg" class="Menu-Dropdown-Icon" style="stroke: #ffffff;"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+                <a class="Current-Page-Text" style="position: absolute; color: #ffffff; top: -3px; left: 64px;">Coding Projects</a>
+             </div>
+        </button>
+        
+        <a class="Website-Title" onclick=home() style="position: absolute; top: -3px; right: 0;">JacksonFischer.com</a> 
+        <div style="border-right: solid 1px var(--glass-edge);"></div>
+        <div id="MenuDropdown" class="Menu-Dropdown" style="position: absolute; top: 48px; left: 0; margin-top: -310px; width: 320px; background-color: transparent;" >
+            <div id="Dropdown1" class="Dropdown glass" style="background-color: #0a0c14ce; border-right: solid 1px var(--glass-edge); border-bottom: solid 1px var(--glass-edge);">
+                <button class="Page-Select-Button" onclick=home()>
+                    <div style="float: left;">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="Dash" style="stroke: #ffffff;"><line x1="3" y1="12" x2="21" y2="12"></line></svg>
+                        <a id="Page-Select1" class="Page-Select" style="color: #ffffff;">Home</a>
+                    </div>
+                </button>
+            </div>
+            <div id="Dropdown2" class="Dropdown glass" style="background-color: #0a0c14ce; border-right: solid 1px var(--glass-edge); border-bottom: solid 1px var(--glass-edge);">
+                <button class="Page-Select-Button" onclick=design()>
+                    <div style="float: left;">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="Dash" style="stroke: #ffffff;"><line x1="3" y1="12" x2="21" y2="12"></line></svg>
+                        <a id="Page-Select2" class="Page-Select" style="color: #ffffff;">3D Design Portfolio</a>
+                    </div>
+                </button>
+            </div>
+            <div id="Dropdown3" class="Dropdown glass" style="background-color: #0a0c14ce; border-right: solid 1px var(--glass-edge); border-bottom: solid 1px var(--glass-edge);">
+                <button class="Page-Select-Button" onclick=woodworking()>
+                    <div style="float: left;">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="Dash" style="stroke: #ffffff;"><line x1="3" y1="12" x2="21" y2="12"></line></svg>
+                        <a id="Page-Select3" class="Page-Select" style="color: #ffffff;">Woodworking</a>
+                    </div>
+                </button>
+            </div>
+            <div id="Dropdown4" class="Dropdown glass" style="background-color: #0a0c14ce; border-right: solid 1px var(--glass-edge); border-bottom: solid 1px var(--glass-edge);border-radius: 0 0 8px 8px;"
+                <button class="Page-Select-Button" onclick=resume()>
+                    <div style="float: left;">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="Dash" style="stroke: #ffffff;"><line x1="3" y1="12" x2="21" y2="12"></line></svg>
+                        <a id="Page-Select4" class="Page-Select" style="color: #ffffff;">Extended Resume</a>
+                    </div>
+                </button>
+            </div>
+        </div> 
+    </div>
+
+    <canvas aria-hidden="true"></canvas>
+
+    <!-- Displacement map for the liquid-glass refraction. -->
+    <svg width="0" height="0" style="position: absolute" aria-hidden="true">
+      <filter id="liquid-glass" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
+        <feTurbulence type="fractalNoise" baseFrequency="0.007 0.011" numOctaves="2" seed="11" result="noise" />
+        <feGaussianBlur in="noise" stdDeviation="2" result="map" />
+        <feDisplacementMap in="SourceGraphic" in2="map" scale="40" xChannelSelector="R" yChannelSelector="G" />
+      </filter>
+    </svg>
+
+        <main class="stage">
+      <!-- Dia's mark, cut out of a screenshot (a concept redesign, not affiliated with Dia). -->
+      <div class="main-content-box glass">
+        <h1 class="greeting">Coding Projects</h1>
+
+        <div id="simDiv">
+            <h1 style="display: flex; align-items: center; gap: 8px;">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-arrow-up-right">
+                    <line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+                Nation-Sim
+            </h1>
+            <p>A complex nation simulation game including:</p>
+                <ul>
+                    <li>Complex world creation mechanics</li>
+                    <li>National diplomacy and relations</li>
+                    <li>Dynamic economy and resource management</li>
+                    <li>Military conflicts and warfare</li>
+                    <li>Naval warfare and trade</li>
+                    <li>Revolutions and collapses</li>
+                    <li>Event mechanics</li>
+                </ul>
+        </div>
+        <br>
+        <div id="ficlioDiv">
+            <h1 style="display: flex; align-items: center; gap: 8px;">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-arrow-up-right">
+                    <line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+                Ficlio
+            </h1>
+            <p>A digital E-reader App that features:</p>
+                <ul>
+                    <li>A modern, intuitive interface</li>
+                    <li>Advanced search and filtering capabilities</li>
+                    <li>Customizable reading experience</li>
+                    <li>Support for multiple file formats</li>
+                    <li>Support for comicbooks and other image based formats</li>
+                </ul>
+        </div>
+                <!-- Future HTML elements will go here -->
+      </div>
+    </main>
+
+    <footer style="background-color: black; border-top: solid 1px #333; padding: 10px 24px; font-size: 13px; color: #ffffff; display: flex; justify-content: space-between; align-items: center; width: 100%; box-sizing: border-box; margin-top: auto; z-index: 100;">
+        <p style="margin: 0; font-style: italic; color: rgba(255, 255, 255, 0.8);">This website was created in part with AI code.</p>
+        <div style="display: flex; gap: 12px; align-items: center;">
+            <span style="font-weight: 500; color: #ffffff;">JacksonFischer.com</span>
+            <span>•</span>
+            <a href="mailto:jackson@jacksonfischer.com" style="color: inherit; text-decoration: underline;">jackson@jacksonfischer.com</a>
+        </div>
+    </footer>
+  </body>
+</html>

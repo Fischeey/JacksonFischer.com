@@ -1,0 +1,78 @@
+/* Scroll-snap container styling for horizontal 3D Design panels */
+html {
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
+    width: 100vw;
+    height: 100vh;
+    overflow: hidden;
+}
+
+body.Body {
+    background-color: #495057;
+    margin: 0;
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    flex-direction: row;
+    overflow-x: auto;
+    overflow-y: hidden;
+    scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch;
+}
+
+/* Header needs to remain sticky across the top viewport */
+.Header {
+    position: fixed !important;
+    top: 0;
+    left: 0;
+    width: 100vw !important;
+    z-index: 100;
+    background-color: #212529 !important;
+}
+
+/* Each scroll snap panel takes up the full viewport width and height below the 48px sticky header */
+.snap-panel, .snap-panel-intro {
+    scroll-snap-align: start;
+    scroll-snap-stop: always;
+    width: 100vw;
+    min-height: 100vh;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    box-sizing: border-box;
+    padding: calc(48px + 20px) 24px 20px 24px;
+    position: relative;
+    overflow-y: auto;
+    flex-shrink: 0;
+}
+
+/* Content wrapper inside panels */
+.panel-content {
+    max-width: 1000px;
+    width: 100%;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Adjust slideshow sizing within panels so they don't overflow viewport height */
+.snap-panel .slideshow-container {
+    max-height: calc(100vh - 220px);
+    max-width: 800px;
+    width: 100%;
+    margin: auto;
+}
+
+.snap-panel .slideshow-container img,
+.snap-panel .slideshow-container video {
+    max-height: calc(100vh - 270px);
+    width: auto !important;
+    max-width: 100%;
+    object-fit: contain;
+    display: block;
+    margin: auto;
+}

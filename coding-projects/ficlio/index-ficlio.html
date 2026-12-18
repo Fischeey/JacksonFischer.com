@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jackson Fischer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../../style.css">
+    <link rel="stylesheet" href="./style-ficlio.css">
+    <script src="../../main.js"></script>
+</head>
+<body id="Body" class="Body" style="padding-top: 48px; box-sizing: border-box;">
+    <div id="Header" class="Header solid-header">
+        <button onclick="MenuDropdown()" id="Menu-Button" class="Menu-Button" style="border-right: solid 1px #2f0e07; width: 320px;">
+            <div class="Menu-Dropdown-Button-Div">
+                <svg xmlns="http://www.w3.org/2000/svg" class="Menu-Dropdown-Icon" style="stroke: #2f0e07;">
+                    <line x1="3" y1="12" x2="21" y2="12"></line>
+                    <line x1="3" y1="6" x2="21" y2="6"></line>
+                    <line x1="3" y1="18" x2="21" y2="18"></line>
+                </svg>
+                <a class="Current-Page-Text" style="position: absolute; color: #2f0e07; top: -3px; left: 64px;">fic-lio</a>
+             </div>
+        </button>
+        
+        <a class="Website-Title" onclick="home()" style="position: absolute; top: -3px; right: 0;">JacksonFischer.com</a>
+        <div class="project-navigation" role="group" aria-label="Project navigation">
+            <button type="button" class="project-navigation-button" onclick="nationsim()" aria-label="Previous project: Nation Simulation" title="Previous project: Nation Simulation">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M19 12H5"></path>
+                    <path d="m12 19-7-7 7-7"></path>
+                </svg>
+            </button>
+            <span class="project-navigation-title">coding-projects</span>
+            <button type="button" class="project-navigation-button" onclick="nationsim()" aria-label="Next project: Nation Simulation" title="Next project: Nation Simulation">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M5 12h14"></path>
+                    <path d="m12 5 7 7-7 7"></path>
+                </svg>
+            </button>
+        </div>
+        <div style="border-right: solid 1px #2f0e07;"></div>
+        <div id="MenuDropdown" class="Menu-Dropdown" style="position: absolute; top: 48px; left: 0; margin-top: -310px; width: 320px; background-color: transparent;">
+            <div id="Dropdown1" class="Dropdown solid-dropdown">
+                <button class="Page-Select-Button" onclick="home()">
+                    <div style="float: left;">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="Dash" style="stroke: #2f0e07;"><line x1="3" y1="12" x2="21" y2="12"></line></svg>
+                        <a id="Page-Select1" class="Page-Select" style="color: #2f0e07;">Home</a>
+                    </div>
+                </button>
+            </div>
+            <div id="Dropdown2" class="Dropdown solid-dropdown">
+                <button class="Page-Select-Button" onclick="design()">
+                    <div style="float: left;">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="Dash" style="stroke: #2f0e07;"><line x1="3" y1="12" x2="21" y2="12"></line></svg>
+                        <a id="Page-Select2" class="Page-Select" style="color: #2f0e07;">3D Design Portfolio</a>
+                    </div>
+                </button>
+            </div>
+            <div id="Dropdown3" class="Dropdown solid-dropdown">
+                <button class="Page-Select-Button" onclick="woodworking()">
+                    <div style="float: left;">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="Dash" style="stroke: #2f0e07;"><line x1="3" y1="12" x2="21" y2="12"></line></svg>
+                        <a id="Page-Select3" class="Page-Select" style="color: #2f0e07;">Woodworking</a>
+                    </div>
+                </button>
+            </div>
+            <div id="Dropdown4" class="Dropdown solid-dropdown">
+                <button class="Page-Select-Button" onclick="resume()">
+                    <div style="float: left;">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="Dash" style="stroke: #2f0e07;"><line x1="3" y1="12" x2="21" y2="12"></line></svg>
+                        <a id="Page-Select4" class="Page-Select" style="color: #2f0e07;">Extended Resume</a>
+                    </div>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <div class="mainbody">
+
+        <br><br> <a class="sectionTitles">ficlio</a>
+        <hr style="  display: block;
+        margin-top: 0.5em;
+        margin-bottom: 0.5em;
+        margin-left: auto;
+        margin-right: auto;
+        border-style: inset;
+        border-width: 1px;">
+
+        <video  style="width:100%" class="bodyVideo" autoplay="autoplay" loop>
+            <source src="./ficlio-vid.mp4" >
+            video unable to load
+        </video>
+        <div id = "spaceshiptext8" class="text">ficlio video</div>
+
+
+
+        <a class="BodyText">
+            ficlio is a digital e-reader desktop applicaiton i have been developing using a tool called electron. the app is bsed on using HTML, CSS, and JS<br>
+            to create the viewing system, the video shown shows some of the parts that have been implemented such as the filetree and file opening,<br>
+            in addition features such as file creation and image set creating aswell as adding descriptions, ratings, and favorites. some things that are <br>
+            planned but not yet created are the search system, text file reading, tag system, and more
+            
+        </a>
+        <br>
+        <a class="BodyText" href="https://github.com/Fischeey/fic-lio">GitHub</a>
+
+    </div>
+</body>
+</html>
