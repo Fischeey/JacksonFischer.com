@@ -50,7 +50,7 @@ body.Body {
 
 /* Content wrapper inside panels */
 .panel-content {
-    max-width: 1200px;
+    max-width: 1000px;
     width: 100%;
     margin: auto;
     display: flex;
@@ -62,7 +62,7 @@ body.Body {
 /* Adjust slideshow sizing within panels so they don't overflow viewport height */
 .snap-panel .slideshow-container {
     max-height: calc(100vh - 220px);
-    max-width: 950px;
+    max-width: 800px;
     width: 100%;
     margin: auto;
 }

@@ -10,51 +10,51 @@
     <script src="/main.js"></script>
     <script src="slideshow.js"></script>
 </head>
-<body id="Body" class="Body">
-    <div id="Header" class="Header" style="position: fixed !important; top: 0; left: 0; width: 100vw !important; z-index: 100;"> 
-        <button onclick="MenuDropdown()" id="Menu-Button" class="Menu-Button" style="width: 320px; border-right: solid 1px grey;"> 
-            <div class="Menu-Dropdown-Button-Div">
-                <svg xmlns="http://www.w3.org/2000/svg" class="Menu-Dropdown-Icon"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
-                <a class="Current-Page-Text" style="position: absolute; top: -3px; left: 64px;">3D Design Portfolio</a>
-             </div>
-        </button>
+<body id="Body" class="Body" style="background-color: #2D3339;">
+    <div id="Header" class="Header" style="position: fixed !important; top: 0; left: 0; width: 100vw !important; z-index: 100; background-color: #1B1F22 !important;"> 
+    <button onclick="MenuDropdown()" id="Menu-Button" class="Menu-Button" style="width: 320px; border-right: solid 1px grey; background-color: #1B1F22;"> 
+    <div class="Menu-Dropdown-Button-Div">
+        <svg xmlns="http://www.w3.org/2000/svg" class="Menu-Dropdown-Icon"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+        <a class="Current-Page-Text" style="position: absolute; top: -3px; left: 64px;">3D Design Portfolio</a>
+     </div>
+    </button>
         
-        <a class="Website-Title" onclick="home()" style="position: absolute; top: -3px; right: 0;">JacksonFischer.com</a> 
-        <div style="border-right: solid 1px grey;"></div>
-        <div id="MenuDropdown" class="Menu-Dropdown" style="position: absolute; top: 48px; left: 0; margin-top: -310px; width: 320px;">
-            <div id="Dropdown1" class="Dropdown" style="background-color: #555555; border-right: solid 1px grey; border-bottom: solid 1px grey;">
-                <button class="Page-Select-Button" onclick="home()">
-                    <div style="float: left;">
-                        <svg xmlns="http://www.w3.org/2000/svg" class="Dash"><line x1="3" y1="12" x2="21" y2="12"></line></svg>
-                        <a id="Page-Select1" class="Page-Select">Home</a>
-                    </div>
-                </button>
-            </div>
-            <div id="Dropdown2" class="Dropdown" style="background-color: #555555; border-right: solid 1px grey; border-bottom: solid 1px grey;">
-                <button class="Page-Select-Button" onclick="woodworking()">
-                    <div style="float: left;">
-                        <svg xmlns="http://www.w3.org/2000/svg" class="Dash"><line x1="3" y1="12" x2="21" y2="12"></line></svg>
-                        <a id="Page-Select2" class="Page-Select">Woodworking</a>
-                    </div>
-                </button>
-            </div>
-            <div id="Dropdown3" class="Dropdown" style="background-color: #555555; border-right: solid 1px grey; border-bottom: solid 1px grey;">
-                <button class="Page-Select-Button" onclick="resume()">
-                    <div style="float: left;">
-                        <svg xmlns="http://www.w3.org/2000/svg" class="Dash"><line x1="3" y1="12" x2="21" y2="12"></line></svg>
-                        <a id="Page-Select3" class="Page-Select">Extended Resume</a>
-                    </div>
-                </button>
-            </div>
-            <div id="Dropdown4" class="Dropdown" style="background-color: #555555; border-right: solid 1px grey; border-bottom: solid 1px grey; border-radius: 0 0 8px 8px;">
-                <button class="Page-Select-Button" onclick="codingprojects()">
-                    <div style="float: left;">
-                        <svg xmlns="http://www.w3.org/2000/svg" class="Dash"><line x1="3" y1="12" x2="21" y2="12"></line></svg>
-                        <a id="Page-Select4" class="Page-Select">Coding Projects</a>
-                    </div>
-                </button>
-            </div>
-        </div> 
+    <a class="Website-Title" onclick="home()" style="position: absolute; top: -3px; right: 0;">JacksonFischer.com</a> 
+    <div style="border-right: solid 1px grey;"></div>
+                <div id="MenuDropdown" class="Menu-Dropdown" style="position: absolute; top: 48px; left: 0; margin-top: -310px; width: 320px;">
+                <div id="Dropdown1" class="Dropdown" style="background-color: #24292D; border-right: solid 1px grey; border-bottom: solid 1px grey; height: 48px;">
+                    <button class="Page-Select-Button" onclick="home()">
+                        <div style="float: left;">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="Dash"><line x1="3" y1="12" x2="21" y2="12"></line></svg>
+                            <a id="Page-Select1" class="Page-Select">Home</a>
+                        </div>
+                    </button>
+                </div>
+                <div id="Dropdown2" class="Dropdown" style="background-color: #24292D; border-right: solid 1px grey; border-bottom: solid 1px grey; height: 48px;">
+                    <button class="Page-Select-Button" onclick="woodworking()">
+                        <div style="float: left;">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="Dash"><line x1="3" y1="12" x2="21" y2="12"></line></svg>
+                            <a id="Page-Select2" class="Page-Select">Woodworking</a>
+                        </div>
+                    </button>
+                </div>
+                <div id="Dropdown3" class="Dropdown" style="background-color: #24292D; border-right: solid 1px grey; border-bottom: solid 1px grey; height: 48px;">
+                    <button class="Page-Select-Button" onclick="resume()">
+                        <div style="float: left;">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="Dash"><line x1="3" y1="12" x2="21" y2="12"></line></svg>
+                            <a id="Page-Select3" class="Page-Select">Extended Resume</a>
+                        </div>
+                    </button>
+                </div>
+                <div id="Dropdown4" class="Dropdown" style="background-color: #24292D; border-right: solid 1px grey; border-bottom: solid 1px grey; border-radius: 0 0 8px 8px; height: 48px;">
+                    <button class="Page-Select-Button" onclick="codingprojects()">
+                        <div style="float: left;">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="Dash"><line x1="3" y1="12" x2="21" y2="12"></line></svg>
+                            <a id="Page-Select4" class="Page-Select">Coding Projects</a>
+                        </div>
+                    </button>
+                </div>
+    </div> 
     </div>
 
     <!-- 1. Intro Panel -->
@@ -517,7 +517,7 @@
             </a>
         </div>
     </section>
-        <footer style="background-color: #555555; border-top: solid 1px grey; padding: 10px 24px; font-size: 13px; color: #ffffff; display: flex; justify-content: space-between; align-items: center; width: 100%; box-sizing: border-box; flex-shrink: 0; z-index: 100;">
+        <footer style="background-color: #1B1F22; border-top: solid 1px grey; padding: 10px 24px; font-size: 13px; color: #ffffff; display: flex; justify-content: space-between; align-items: center; width: 100%; box-sizing: border-box; flex-shrink: 0; z-index: 100;">
         <p style="margin: 0; font-style: italic; color: rgba(255, 255, 255, 0.8);">This website was created in part with AI code.</p>
         <div style="display: flex; gap: 12px; align-items: center;">
             <span style="font-weight: 500; color: #ffffff;">JacksonFischer.com</span>

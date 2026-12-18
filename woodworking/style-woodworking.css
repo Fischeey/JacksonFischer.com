@@ -1,62 +1,69 @@
+
+
+
+
+
 :root {
-    --woodworking-background: #ede0d4;
-    --woodworking-surface: #ddb892;
-    --woodworking-text: #582f0e;
-    --woodworking-accent: #9c6644;
+    --woodworking-background: #311B0C;
+    --woodworking-surface: #211208;
+    --woodworking-text: #ffffff;
+    --woodworking-accent: #100904;
 }
 
 .Body {
-    background-color: var(--woodworking-background);
-    color: var(--woodworking-text);
+    background-color: var(--woodworking-background) !important;
+    color: var(--woodworking-text) !important;
 }
 
 .Header {
-    background-color: var(--woodworking-accent);
-    border-bottom-color: var(--woodworking-text);
+    background-color: var(--woodworking-accent) !important;
+    border-bottom-color: var(--woodworking-text) !important;
 }
 
 .Website-Title,
 .Current-Page-Text,
 .Page-Select {
-    color: var(--woodworking-text);
+    color: var(--woodworking-text) !important;
 }
 
 .Menu-Button {
-    border-right-color: var(--woodworking-text);
+    border-right-color: var(--woodworking-text) !important;
 }
 
 .Menu-Dropdown {
-    background-color: var(--woodworking-surface);
+    background-color: var(--woodworking-surface) !important;
 }
 
 .Dropdown {
-    color: var(--woodworking-text);
-    background-color: var(--woodworking-surface);
-    border-right-color: var(--woodworking-text);
-    border-bottom-color: var(--woodworking-text);
+    color: var(--woodworking-text) !important;
+    background-color: var(--woodworking-surface) !important;
+    border-right-color: var(--woodworking-text) !important;
+    border-bottom-color: var(--woodworking-text) !important;
 }
 
 .Dash,
 .Menu-Dropdown-Icon {
-    stroke: var(--woodworking-text);
+    stroke: var(--woodworking-text) !important;
 }
 
 .Page-Select-Button:hover .Page-Select,
 .Menu-Dropdown-Button-Div:hover .Current-Page-Text {
-    color: var(--woodworking-accent) !important;
+    color: var(--woodworking-text) !important;
+    opacity: 0.7;
 }
 
 .Page-Select-Button:hover .Dash,
 .Menu-Dropdown-Button-Div:hover .Menu-Dropdown-Icon {
-    stroke: var(--woodworking-accent);
+    stroke: var(--woodworking-text) !important;
+    opacity: 0.7;
 }
 
 .mainbody,
 .BodyText,
 .sectionTitles {
-    color: var(--woodworking-text);
+    color: var(--woodworking-text) !important;
 }
 
 .mainbody hr {
-    border-color: var(--woodworking-accent);
+    border-color: var(--woodworking-text) !important;
 }
