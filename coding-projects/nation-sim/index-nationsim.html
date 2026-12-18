@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Procedural Terrain Generator</title>
+    <link rel="stylesheet" href="/style.css">
+    <link rel="stylesheet" href="./style-nationsim.css">
+    <script src="/main.js"></script>
+    <script src="./js/main-nationsim.js" type="module"></script>
+</head>
+<body>
+
+    <div id="Header" class="Header solid-header">
+        <button onclick="MenuDropdown()" id="Menu-Button" class="Menu-Button" style="border-right: solid 1px var(--glass-edge); width: 320px;">
+            <div class="Menu-Dropdown-Button-Div">
+                <svg xmlns="http://www.w3.org/2000/svg" class="Menu-Dropdown-Icon" style="stroke: #ede0d4;">
+                    <line x1="3" y1="12" x2="21" y2="12"></line>
+                    <line x1="3" y1="6" x2="21" y2="6"></line>
+                    <line x1="3" y1="18" x2="21" y2="18"></line>
+                </svg>
+                <a class="Current-Page-Text" style="position: absolute; color: #ede0d4; top: -3px; left: 64px;">Nation Simulation</a>
+            </div>
+        </button>
+        <a class="Website-Title" onclick="home()" style="position: absolute; top: -3px; right: 0;">JacksonFischer.com</a>
+        <div class="project-navigation" role="group" aria-label="Project navigation">
+            <button type="button" class="project-navigation-button" onclick="ficlio()" aria-label="Previous project: Ficlio" title="Previous project: Ficlio">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M19 12H5"></path>
+                    <path d="m12 19-7-7 7-7"></path>
+                </svg>
+            </button>
+            <span class="project-navigation-title">coding-projects</span>
+            <button type="button" class="project-navigation-button" onclick="ficlio()" aria-label="Next project: Ficlio" title="Next project: Ficlio">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M5 12h14"></path>
+                    <path d="m12 5 7 7-7 7"></path>
+                </svg>
+            </button>
+        </div>
+        <div style="border-right: solid 1px var(--glass-edge);"></div>
+        <div id="MenuDropdown" class="Menu-Dropdown" style="position: absolute; top: 48px; left: 0; margin-top: -310px; width: 320px; background-color: transparent;">
+            <div id="Dropdown1" class="Dropdown solid-dropdown" style="background-color: #9c6644; border-right: solid 1px var(--glass-edge); border-bottom: solid 1px var(--glass-edge);">
+                <button class="Page-Select-Button" onclick="home()">
+                    <div style="float: left;">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="Dash" style="stroke: #ede0d4;"><line x1="3" y1="12" x2="21" y2="12"></line></svg>
+                        <a id="Page-Select1" class="Page-Select" style="color: #ede0d4;">Home</a>
+                    </div>
+                </button>
+            </div>
+            <div id="Dropdown2" class="Dropdown solid-dropdown" style="background-color: #9c6644; border-right: solid 1px var(--glass-edge); border-bottom: solid 1px var(--glass-edge);">
+                <button class="Page-Select-Button" onclick="design()">
+                    <div style="float: left;">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="Dash" style="stroke: #ede0d4;"><line x1="3" y1="12" x2="21" y2="12"></line></svg>
+                        <a id="Page-Select2" class="Page-Select" style="color: #ede0d4;">3D Design Portfolio</a>
+                    </div>
+                </button>
+            </div>
+            <div id="Dropdown3" class="Dropdown solid-dropdown" style="background-color: #9c6644; border-right: solid 1px var(--glass-edge); border-bottom: solid 1px var(--glass-edge);">
+                <button class="Page-Select-Button" onclick="woodworking()">
+                    <div style="float: left;">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="Dash" style="stroke: #ede0d4;"><line x1="3" y1="12" x2="21" y2="12"></line></svg>
+                        <a id="Page-Select3" class="Page-Select" style="color: #ede0d4;">Woodworking</a>
+                    </div>
+                </button>
+            </div>
+            <div id="Dropdown4" class="Dropdown solid-dropdown" style="background-color: #9c6644; border-right: solid 1px var(--glass-edge); border-bottom: solid 1px var(--glass-edge);">
+                <button class="Page-Select-Button" onclick="resume()">
+                    <div style="float: left;">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="Dash" style="stroke: #ede0d4;"><line x1="3" y1="12" x2="21" y2="12"></line></svg>
+                        <a id="Page-Select4" class="Page-Select" style="color: #ede0d4;">Extended Resume</a>
+                    </div>
+                </button>
+            </div>
+            <div id="Dropdown5" class="Dropdown solid-dropdown" style="background-color: #9c6644; border-right: solid 1px var(--glass-edge); border-bottom: solid 1px var(--glass-edge); border-radius: 0 0 8px 8px;">
+                <button class="Page-Select-Button" onclick="codingprojects()">
+                    <div style="float: left;">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="Dash" style="stroke: #ede0d4;"><line x1="3" y1="12" x2="21" y2="12"></line></svg>
+                        <a id="Page-Select5" class="Page-Select" style="color: #ede0d4;">Coding Projects</a>
+                    </div>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Application Layout Container (3-Column Layout: Left Sidebars, Center Map Canvas, Right Popups/Diplomacy/Menus) -->
+    <div id="appLayoutContainer" style="display: flex; flex-direction: row; gap: 20px; align-items: flex-start; justify-content: center; width: 100%; max-width: 1700px; box-sizing: border-box;">
+        
+        <!-- LEFT COLUMN: Info Sidebar & Simulation Controls / Nation Settings -->
+        <div id="leftColumn" style="display: flex; flex-direction: column; gap: 15px; width: 320px; flex: 0 1 320px; min-width: 220px;">
+            
+            <!-- Info Sidebar (Clean static sidebar instead of floating overlay) -->
+            <div id="infoSidebar" class="collapsed" style="background: rgba(30, 30, 30, 0.95); border: 1px solid #444; border-radius: 8px; padding: 15px; box-sizing: border-box; display: flex; flex-direction: column; gap: 10px; max-height: 450px; overflow-y: auto; transition: opacity 0.2s ease, transform 0.2s ease;">
+                <div class="panel-header-row" style="margin-top: 0;">
+                    <h3 id="sidebarTitle" style="color: #9c6644; font-size: 15px; margin: 0;">Province & Nation</h3>
+                    <button id="closeSidebarBtn" title="Close Sidebar" style="background: transparent; border: none; color: #aaa; font-size: 18px; cursor: pointer; padding: 0 5px;">&times;</button>
+                </div>
+                <div id="sidebarContent" style="display: flex; flex-direction: column; gap: 10px; font-size: 13px; color: #7f5539;">
+                    <p style="color: #7f5539; font-style: italic; margin: 0;">Click on any nation's territory on the map to view detailed statistics.</p>
+                </div>
+            </div>
+
+                        <!-- Manual Events Trigger Section (Placed right below simulation controls when user can trigger them) -->
+            <div id="manualEventsContainer" style="background: #2a2a2a; border: 1px solid #444; border-radius: 8px; padding: 15px; box-sizing: border-box; display: flex; flex-direction: column; gap: 8px;">
+                <h4 style="margin: 0; color: #4CAF50; font-size: 14px; border-bottom: 1px solid #444; padding-bottom: 5px;">Trigger Simulation Events</h4>
+                <div style="display: flex; gap: 8px;">
+                    <select id="manualEventSelect" style="flex: 2; padding: 6px; background: #333; color: #ddd; border: 1px solid #444; border-radius: 4px; font-size: 12px;">
+                    <option value="famine">Severe Famine</option>
+                    <option value="diseaseOutbreak">Disease Outbreak</option>
+                    <option value="goldenAge">Cultural Golden Age</option>
+                    <option value="economicBoom">Trading Boom</option>
+                    <option value="militaryReform">Military Reformation</option>
+                    <option value="politicalRevolution">Political Revolution</option>
+                    <option value="diplomaticSummit">Diplomatic Summit</option>
+                    <option value="fishSpawnCollapse">Fish Spawn Collapse</option>
+                    <option value="globalStorms">Global Storms</option>
+                    </select>
+                    <button id="triggerEventBtn" style="flex: 1; background: #FF9800; color: white; border: none; padding: 6px 10px; border-radius: 4px; font-weight: bold; font-size: 12px; cursor: pointer;">Trigger</button>
+                </div>
+                <div id="eventLogBox" style="background: #181818; border: 1px solid #444; border-radius: 4px; padding: 8px; height: 70px; overflow-y: auto; font-size: 11px; color: #aaa;" placeholder="Event log...">No events triggered yet.</div>
+            </div>
+
+        </div>
+
+                <!-- CENTER COLUMN: Map Canvas & Bottom Action Row -->
+                <div id="centerColumn" style="display: flex; flex-direction: column; gap: 15px; align-items: center; flex: 1 1 1080px; min-width: 0;">
+                    <div id="canvasContainer" style="position: relative; box-shadow: 0 10px 30px rgba(0,0,0,0.6); border-radius: 8px; overflow: hidden; background: #193c6e;">
+                        <canvas id="mapCanvas" width="1080" height="720" style="display: block;"></canvas>
+                    </div>
+
+                        <!-- Turn Engine UI Control Bar (Placed below map window in a compact single line) -->
+                        <div id="turnEngineBar" class="collapsed" style="display: none; align-items: center; justify-content: space-between; background: #e6ccb2; border: 1px solid #ddb892; padding: 10px 15px; border-radius: 8px; box-sizing: border-box; box-shadow: 0 10px 30px rgba(127,85,57,0.15); gap: 15px; width: 100%; max-width: 1080px;">
+                            <!-- Left side: Next Turn & Counter -->
+                            <div style="display: flex; align-items: center; gap: 10px; flex-shrink: 0;">
+                                <button id="nextTurnBtn" style="background: #7f5539; color: #ede0d4; border: none; padding: 6px 12px; border-radius: 4px; font-weight: bold; font-size: 13px; cursor: pointer;">Next Turn</button>
+                                <span style="font-size: 12px; color: #7f5539; font-weight: bold;">Year: <span id="turnCounter">1</span></span>
+                            </div>
+                            <!-- Middle: Pause / Play -->
+                            <div style="display: flex; align-items: center; gap: 8px; flex-shrink: 0;">
+                                <button id="autoPlayBtn" style="background: #9c6644; color: #ede0d4; border: none; padding: 6px 16px; border-radius: 4px; font-weight: bold; font-size: 13px; cursor: pointer;">Play</button>
+                            </div>
+                            <!-- Right side: Speed controls -->
+                            <div style="display: flex; align-items: center; gap: 8px; font-size: 12px; color: #4a3525; flex: 1; max-width: 250px; justify-content: flex-end;">
+                                <span style="white-space: nowrap;">Speed:</span>
+                                <input type="range" id="simSpeedRange" min="1" max="10" value="5" style="width: 100%; accent-color: #9c6644;">
+                            </div>
+                        </div>
+
+            <!-- Actions placed directly under the map -->
+            <div class="action-row" style="width: 100%; max-width: 1080px;">
+                <button id="regenerateSeedBtn" title="Re-roll random seed">New World</button>
+                <button id="centerViewBtn" title="Reset camera pan and zoom">Center View</button>
+            </div>
+        </div>
+
+        <!-- RIGHT COLUMN: Diplomacy Visual Overlay Panel & Popups / Menus -->
+        <div id="rightColumn" style="display: flex; flex-direction: column; gap: 15px; width: 280px; flex: 0 1 280px; min-width: 200px;">
+            
+            <!-- Diplomacy Overlay Panel -->
+            <div id="diplomacyPanel" style="background: rgba(30, 30, 30, 0.95); border: 1px solid #444; border-radius: 8px; padding: 15px; box-sizing: border-box; display: flex; flex-direction: column; gap: 10px; font-size: 13px; color: #ddd;">
+                <strong style="color: #4CAF50; font-size: 14px; margin-bottom: 2px;">Diplomacy Overlays</strong>
+                <div style="display: flex; align-items: center; justify-content: space-between; gap: 15px;">
+                    <label for="showRelationsCheck" style="cursor: pointer; margin: 0;">Show Relationships</label>
+                    <input type="checkbox" id="showRelationsCheck" checked style="width: 16px; height: 16px; cursor: pointer;">
+                </div>
+                <div style="display: flex; flex-direction: column; gap: 4px;">
+                    <div style="display: flex; justify-content: space-between; font-size: 12px; color: #aaa;">
+                        <span>Arrowhead Size:</span>
+                        <span id="val_arrowheadSizeRange">6</span>
+                    </div>
+                    <input type="range" id="arrowheadSizeRange" min="3" max="15" step="1" value="6" style="width: 100%;">
+                </div>
+            </div>
+
+            <!-- Event Notifications / Popups Container -->
+            <div id="eventPopupsContainer" style="background: rgba(30, 30, 30, 0.95); border: 1px solid #444; border-radius: 8px; padding: 15px; box-sizing: border-box; display: flex; flex-direction: column; gap: 8px; min-height: 120px;">
+                <strong style="color: #4CAF50; font-size: 14px;">World / Event Log</strong>
+                <div id="popupNotificationList" style="display: flex; flex-direction: column; gap: 6px; font-size: 12px; color: #ccc; max-height: 250px; overflow-y: auto;">
+                    <span style="color: #777; font-style: italic;">Awaiting simulation start...</span>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+        <div id="controlPanel">
+        <div class="panel-header-row" id="worldSettingsHeader">
+            <h3 id="worldSettingsTitle">World Settings</h3>
+            <button id="confirmBtn" title="Confirm current settings">Confirm World</button>
+        </div>
+
+
+
+        <!-- Preset Manager Row -->
+        <div class="preset-manager" style="grid-column: 1 / -1; display: flex; gap: 10px; margin-bottom: 10px; align-items: center; background: #222; padding: 10px; border-radius: 6px;">
+            <select id="presetSelect" style="flex: 3; padding: 8px; background: #333; color: #ddd; border: 1px solid #444; border-radius: 4px;">
+                <option value="">-- Load Preset --</option>
+            </select>
+            <input type="text" id="presetNameInput" placeholder="New preset name..." style="flex: 2; padding: 8px; background: #333; color: #ddd; border: 1px solid #444; border-radius: 4px;">
+            <button id="savePresetBtn" style="flex: 1; background: #2196F3; color: white; border: none; padding: 8px; border-radius: 4px; font-weight: bold; cursor: pointer;">Generate JSON</button>
+            <div style="width: 100%; display: flex; flex-direction: column; gap: 5px; margin-top: 5px;">
+            <label style="font-size: 11px; color: #aaa;">Updated `presets.json` Output (Copy & paste into VS Code):</label>
+            <textarea id="jsonOutputBox" readonly style="width: 100%; height: 80px; background: #181818; color: #4CAF50; font-family: monospace; font-size: 11px; border: 1px solid #444; border-radius: 4px; padding: 6px; box-sizing: border-box;" placeholder="Click 'Save & Generate JSON' to output updated code here..."></textarea>
+        </div>
+    </div>
+        <div class="control-group">
+            <label>Map Width: <span id="val_mapWidth">1080</span>px</label>
+            <input type="range" id="mapWidthRange" min="300" max="1600" step="10" value="1080">
+        </div>
+        <div class="control-group">
+            <label>Map Height: <span id="val_mapHeight">720</span>px</label>
+            <input type="range" id="mapHeightRange" min="300" max="1600" step="10" value="720">
+        </div>
+        <div class="control-group">
+            <label for="confirmScaleRange">Confirm Resolution Scale: <span id="val_confirmScaleRange">2.0</span>x</label>
+            <input type="range" id="confirmScaleRange" min="1.0" max="4.0" step="0.5" value="2.0">
+        </div>
+
+        <h3>Zoom & Framing</h3>
+        <div class="control-group">
+            <label>Terrain Noise Zoom: <span id="val_noiseZoomRange">3.0</span></label>
+            <input type="range" id="noiseZoomRange" min=".4" max="6" step="0.1" value="3">
+        </div>
+        <div class="control-group">
+            <label>Camera Frame Zoom: <span id="val_frameZoomRange">2.0</span></label>
+            <input type="range" id="frameZoomRange" min="0.5" max="6" step="0.2" value="2">
+        </div>
+        <div class="control-group">
+            <label>Island Spread Power: <span id="val_islandSpreadRange">2.0</span></label>
+            <input type="range" id="islandSpreadRange" min="0.1" max="5" step="0.1" value="2">
+        </div>
+        <div class="control-group">
+            <label>Noise Roughness Octaves: <span id="val_roughnessRange">8</span></label>
+            <input type="range" id="roughnessRange" min="1" max="16" step="1" value="8">
+        </div>
+
+        <hr>
+        <h3>Elevation & Biome Thresholds</h3>
+        <div class="control-group">
+            <label>Sea Level: <span id="val_seaLevelRange">0.42</span></label>
+            <input type="range" id="seaLevelRange" min="0.2" max="0.7" step="0.01" value="0.42">
+        </div>
+        <div class="control-group">
+            <label>Base Beach Width: <span id="val_beachWidthRange">0.03</span></label>
+            <input type="range" id="beachWidthRange" min="0.01" max="0.15" step="0.005" value="0.03">
+        </div>
+        <div class="control-group">
+            <label>Beach Var Strength: <span id="val_beachVarRange">0.01</span></label>
+            <input type="range" id="beachVarRange" min="0.0" max="0.1" step="0.005" value="0.01">
+        </div>
+        <div class="control-group">
+            <label>Mountain Threshold: <span id="val_mountainThreshRange">0.4</span></label>
+            <input type="range" id="mountainThreshRange" min="0.2" max="0.9" step="0.01" value="0.4">
+        </div>
+        <div class="control-group">
+            <label>Mountain Base Elevation Offset: <span id="val_mountainBaseOffsetRange">0.15</span></label>
+            <input type="range" id="mountainBaseOffsetRange" min="0.0" max="0.4" step="0.01" value="0.15">
+        </div>
+        <div class="control-group">
+            <label>Snow Threshold Offset: <span id="val_snowThreshRange">0.58</span></label>
+            <input type="range" id="snowThreshRange" min="0.2" max="0.9" step="0.01" value="0.58">
+        </div>
+        <div class="control-group">
+            <label>Snow Noise Scale: <span id="val_snowNoiseScaleRange">28.0</span></label>
+            <input type="range" id="snowNoiseScaleRange" min="5.0" max="80.0" step="1.0" value="28.0">
+        </div>
+
+        <hr>
+        <h3>Lake Controls</h3>
+        <div class="control-group">
+            <label>Small Lakes Size (Scale): <span id="val_smallLakeScaleRange">8.0</span></label>
+            <input type="range" id="smallLakeScaleRange" min="4.0" max="32.0" step="1.0" value="8.0">
+        </div>
+        <div class="control-group">
+            <label>Small Lakes Rarity (Threshold): <span id="val_smallLakeThreshRange">0.55</span></label>
+            <input type="range" id="smallLakeThreshRange" min="0.2" max="0.85" step="0.02" value="0.45">
+        </div>
+        <div class="control-group">
+            <label>Big Lakes Size (Scale): <span id="val_bigLakeScaleRange">2.0</span></label>
+            <input type="range" id="bigLakeScaleRange" min="0.5" max="5.0" step="0.25" value="2.0">
+        </div>
+        <div class="control-group">
+            <label>Big Lakes Rarity (Threshold): <span id="val_bigLakeThreshRange">0.70</span></label>
+            <input type="range" id="bigLakeThreshRange" min="0.5" max="0.90" step="0.02" value="0.55">
+        </div>
+        <div class="control-group">
+            <label>Water Roughness Octaves: <span id="val_waterRoughnessRange">4</span></label>
+            <input type="range" id="waterRoughnessRange" min="1" max="8" step="1" value="4">
+        </div>
+
+        <hr>
+        <h3>Lake-Fed Rivers (Type 1)</h3>
+        <div class="control-group">
+            <label>Lake River Frequency (Spacing): <span id="val_lakeRiverSpacingRange">25</span></label>
+            <input type="range" id="lakeRiverSpacingRange" min="10" max="50" step="5" value="25">
+        </div>
+        <div class="control-group">
+            <label>Lake River Thickness (Radius): <span id="val_lakeRiverThicknessRange">0.5</span></label>
+            <input type="range" id="lakeRiverThicknessRange" min="0" max="2" step="0.25" value="0.5">
+        </div>
+        <div class="control-group">
+            <label>Lake River Meander: <span id="val_lakeRiverWanderRange">1.0</span></label>
+            <input type="range" id="lakeRiverWanderRange" min="0.0" max="3.0" step="0.25" value="1.0">
+        </div>
+
+        <hr>
+        <h3>Trans-Terrain Rivers (Type 2)</h3>
+        <div class="control-group">
+            <label>Trans-Terrain Frequency (Spacing): <span id="val_transRiverSpacingRange">12</span></label>
+            <input type="range" id="transRiverSpacingRange" min="0" max="40" step="2" value="12">
+        </div>
+        <div class="control-group">
+            <label>Trans-Terrain Thickness (Radius): <span id="val_transRiverThicknessRange">1.0</span></label>
+            <input type="range" id="transRiverThicknessRange" min="0.2" max="3.0" step="0.25" value="1.0">
+        </div>
+        <div class="control-group">
+            <label>Trans-Terrain Meander: <span id="val_transRiverWanderRange">4.0</span></label>
+            <input type="range" id="transRiverWanderRange" min="0.0" max="8.0" step="0.25" value="4.0">
+        </div>
+
+        <hr>
+        <h3>Noise & Weathering Scales</h3>
+        <div class="control-group">
+            <label>Warp Intensity 1 (Broad): <span id="val_warp1Range">0.15</span></label>
+            <input type="range" id="warp1Range" min="0.0" max="0.4" step="0.01" value="0.15">
+        </div>
+        <div class="control-group">
+            <label>Warp Intensity 2 (Jagged): <span id="val_warp2Range">0.05</span></label>
+            <input type="range" id="warp2Range" min="0.0" max="0.2" step="0.005" value="0.05">
+        </div>
+        <div class="control-group">
+            <label>Edge Weathering Detail: <span id="val_edgeDetailRange">0.08</span></label>
+            <input type="range" id="edgeDetailRange" min="0.0" max="0.2" step="0.005" value="0.08">
+        </div>
+        <div class="control-group">
+            <label>Snow Buffer Radius: <span id="val_bufferRadiusRange">4</span></label>
+            <input type="range" id="bufferRadiusRange" min="1" max="10" step="1" value="4">
+        </div>
+    </div>
+
+
+
+<!-- Nation Settings Control Panel (Starts collapsed, reveals upon confirming world settings) -->
+<div id="nationPanel" class="control-panel collapsed" style="display: grid; margin-top: 20px;">
+    <div class="panel-header-row" id="nationSettingsHeader">
+        <h3 id="nationSettingsTitle">Nation Settings</h3>
+        <button id="confirmNationBtn" title="Confirm nation settings">Confirm Nations</button>
+    </div>
+    
+    <div class="control-group">
+        <label for="targetNationsRange">Target Nations / Capitals: <span id="val_targetNationsRange">8</span></label>
+        <input type="range" id="targetNationsRange" min="1" max="15" step="1" value="8">
+    </div>
+    <div class="control-group">
+        <label for="maxStartPixelsRange">Max Start Pixels: <span id="val_maxStartPixelsRange">1500</span></label>
+        <input type="range" id="maxStartPixelsRange" min="200" max="5000" step="100" value="1500">
+    </div>
+        <div class="control-group">
+            <label for="landInfluenceDivisorRange">Pixels Per Influence (Land Cost): <span id="val_landInfluenceDivisorRange">2</span></label>
+            <input type="range" id="landInfluenceDivisorRange" min="1" max="10" step="1" value="6">
+        </div>
+        <div class="control-group">
+            <label for="warFatigueRateRange">War Fatigue Accumulation Speed: <span id="val_warFatigueRateRange">0.25</span>x</label>
+            <input type="range" id="warFatigueRateRange" min="0.05" max="1.5" step="0.05" value="0.25">
+        </div>
+        <div class="control-group">
+            <label for="waterSupplyMultiplierRange">Water Supply Multiplier: <span id="val_waterSupplyMultiplierRange">1.0</span></label>
+        <input type="range" id="waterSupplyMultiplierRange" min="0.1" max="5.0" step="0.1" value="1.0">
+    </div>
+    <div class="control-group">
+        <label for="foodSupplyMultiplierRange">Food Supply Multiplier: <span id="val_foodSupplyMultiplierRange">1.0</span></label>
+        <input type="range" id="foodSupplyMultiplierRange" min="0.1" max="5.0" step="0.1" value="1.0">
+    </div>
+        <div class="control-group">
+        <label for="mountainSupplyMultiplierRange">Mountain Supply Multiplier: <span id="val_mountainSupplyMultiplierRange">1.0</span></label>
+        <input type="range" id="mountainSupplyMultiplierRange" min="0.1" max="5.0" step="0.1" value="1.0">
+    </div>
+
+        <hr>
+</div>
+
+<script type="module" src="js/main-nationsim.js"></script>
+
+</body>
+</html>
