@@ -16,26 +16,25 @@ function MenuDropdown() {
 
 
 function home() {
-    window.open("http://jacksonfischer.com","_self");
+    window.open("/index.html", "_self");
 }
 function codingprojects() {
-    window.open("http://jacksonfischer.com/coding-projects/index-codeproj.html","_self");
+    window.open("/coding-projects/index-codeproj.html", "_self");
 }
 function ficlio() {
-    window.open("http://jacksonfischer.com/coding-projects/ficlio/index-ficlio.html","_self");
+    window.open("/coding-projects/ficlio/index-ficlio.html", "_self");
 }
 function design() {
-    window.open("http://jacksonfischer.com/3dDesign/index-design.html","_self");
+    window.open("/3dDesign/index-design.html", "_self");
 }
-
 function woodworking() {
-    window.open("http://jacksonfischer.com/woodworking/index-wood.html","_self");
+    window.open("/woodworking/index-wood.html", "_self");
 }
 function resume() {
-    window.open("http://jacksonfischer.com/resume/index-resume.html","_self");
+    window.open("/resume/index-resume.html", "_self");
 }
 function nationsim() {
-    window.open("http://jacksonfischer.com/coding-projects/nation-sim/index-nationsim.html","_self");
+    window.open("/coding-projects/nation-sim/index-nationsim.html", "_self");
 }
 // function secret() {
 //     window.open("http://x.jacksonfischer.com","_self");
