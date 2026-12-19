@@ -8,67 +8,49 @@
     <script src="main.js"></script>
 </head>
 <body  id = "Body" class = "Body" style="background-color: #0B161E; display: flex; flex-direction: column; min-height: 100vh; margin: 0;">
-                                <div id="Header" class="Header" style="background-color: #060B0F;"> 
-        <button onclick="MenuDropdown()" id="Menu-Button" class="Menu-Button" style="border-right: solid 1px grey; width: 320px; background-color: #060B0F;"> 
-            <div class="Menu-Dropdown-Button-Div">
-                <svg xmlns="http://www.w3.org/2000/svg" class="Menu-Dropdown-Icon"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
-                <a class="Current-Page-Text" style="position: absolute; top: -3px; left: 64px;">Home</a>
-             </div>
-        </button>
-        
-        <a class="Website-Title" onclick="home()" style="position: absolute; top: -3px; right: 0;">JacksonFischer.com</a> 
-        <div style="border-right: solid 1px grey;"></div>
-        <div id="MenuDropdown" class="Menu-Dropdown" style="position: absolute; top: 48px; left: 0; margin-top: -248px; width: 320px;">
-            <div id="Dropdown1" class="Dropdown" style="background-color: #060B0F; border-right: solid 1px grey; border-bottom: solid 1px grey;">
-                <button class="Page-Select-Button" onclick="design()">
-                    <div style="float: left;">
-                        <svg xmlns="http://www.w3.org/2000/svg" class="Dash"><line x1="3" y1="12" x2="21" y2="12"></line></svg>
-                        <a id="Page-Select1" class="Page-Select">3D Design Portfolio</a>
-                    </div>
-                </button>
-            </div>
-            <div id="Dropdown2" class="Dropdown" style="background-color: #060B0F; border-right: solid 1px grey; border-bottom: solid 1px grey;">
-                <button class="Page-Select-Button" onclick="woodworking()">
-                    <div style="float: left;">
-                        <svg xmlns="http://www.w3.org/2000/svg" class="Dash"><line x1="3" y1="12" x2="21" y2="12"></line></svg>
-                        <a id="Page-Select2" class="Page-Select">Woodworking</a>
-                    </div>
-                </button>
-            </div>
-            <div id="Dropdown3" class="Dropdown" style="background-color: #060B0F; border-right: solid 1px grey; border-bottom: solid 1px grey;">
-                <button class="Page-Select-Button" onclick="resume()">
-                    <div style="float: left;">
-                        <svg xmlns="http://www.w3.org/2000/svg" class="Dash"><line x1="3" y1="12" x2="21" y2="12"></line></svg>
-                        <a id="Page-Select3" class="Page-Select">Extended Resume</a>
-                    </div>
-                </button>
-            </div>
-            <div id="Dropdown4" class="Dropdown" style="background-color: #060B0F; border-right: solid 1px grey; border-bottom: solid 1px grey; border-radius: 0 0 8px 8px;">
-                <button class="Page-Select-Button" onclick="codingprojects()">
-                    <div style="float: left;">
-                        <svg xmlns="http://www.w3.org/2000/svg" class="Dash"><line x1="3" y1="12" x2="21" y2="12"></line></svg>
-                        <a id="Page-Select4" class="Page-Select">Coding Projects</a>
-                    </div>
-                </button>
-            </div>
-        </div> 
-    </div>
 
-    <div class="mainbody" style="flex: 1;">
-        <a class="BodyText">hello, my name is jackson and this is my website, you can follow the links above to go to any of the sections<br>
-            you can also email me at jackson@jacksonfischer.com if you need anything (this is a forwarding email so it might change)</a>
-            <br><br><br>
-            <a class="BodyText">currently this website is only optimized for computer so mobile users i am sorry</a>
-            <br><br><br>
-        <img class="bodyImage" src="/dog.jpg">
-    </div>
-    <footer style="background-color: #060B0F; border-top: solid 1px grey; padding: 10px 24px; font-size: 13px; color: #ffffff; display: flex; justify-content: space-between; align-items: center; width: 100%; box-sizing: border-box; flex-shrink: 0;">
-        <p style="margin: 0; font-style: italic; color: rgba(255, 255, 255, 0.8);">This website was created in part with AI code.</p>
-        <div style="display: flex; gap: 12px; align-items: center;">
-            <span style="font-weight: 500; color: #ffffff;">JacksonFischer.com</span>
-            <span>•</span>
-            <a href="mailto:jackson@jacksonfischer.com" style="color: inherit; text-decoration: underline;">jackson@jacksonfischer.com</a>
+        <div class="mainbody" style="flex: 1; display: flex; width: 100%; box-sizing: border-box; margin: 0; justify-content: center; gap: 32px; padding: 32px;">
+        <!-- Left column holding the main text box and the footer info text below it -->
+        <div style="display: flex; flex-direction: column; gap: 16px; flex: 0 0 700px; max-width: 700px;">
+            <!-- Large main box in the middle holding text content -->
+            <div style="padding: 40px; box-sizing: border-box; display: flex; flex-direction: column; align-items: center; text-align: center; border: solid 1px #00382B; background-color: #060B0F;">
+                <a class="BodyText" style="color: grey; line-height: 1.6;">hello, my name is jackson and this is my website, you can follow the links to the right to go to any of the sections<br>
+                    you can also email me at jackson@jacksonfischer.com if you need anything (this is a forwarding email so it might change)</a>
+                    <br><br>
+                    <a class="BodyText" style="color: grey; line-height: 1.6;">currently this website is only optimized for computer so mobile users i am sorry</a>
+                    <br><br>
+                <img class="bodyImage" src="/dog.jpg">
+            </div>
+
+            <!-- Footer info text below the main box -->
+            <div style="font-size: 13px; color: grey; text-align: center; font-style: italic; padding: 4px 0;">
+                This website was created in part with AI code. • <span style="font-style: normal; font-weight: 500;">JacksonFischer.com</span> • <a href="mailto:jackson@jacksonfischer.com" style="color: inherit; text-decoration: underline; font-style: normal;">jackson@jacksonfischer.com</a>
+            </div>
         </div>
-    </footer>
+
+        <!-- Smaller rectangle on the right side holding the webpage links -->
+        <div style="flex: 0 0 280px; display: flex; flex-direction: column; box-sizing: border-box; border: solid 1px #00382B; background-color: #060B0F; align-self: flex-start;">
+            <div style="border-bottom: solid 1px #00382B; padding: 16px;">
+                <button class="Page-Select-Button" onclick="codingprojects()" style="width: 100%; text-align: left; cursor: pointer; background: transparent; border: none; outline: none;">
+                    <a class="Page-Select" style="color: grey; margin: 0; font-size: 15px; display: block;">Coding Projects</a>
+                </button>
+            </div>
+            <div style="border-bottom: solid 1px #00382B; padding: 16px;">
+                <button class="Page-Select-Button" onclick="resume()" style="width: 100%; text-align: left; cursor: pointer; background: transparent; border: none; outline: none;">
+                    <a class="Page-Select" style="color: grey; margin: 0; font-size: 15px; display: block;">Extended Resume</a>
+                </button>
+            </div>
+            <div style="border-bottom: solid 1px #00382B; padding: 16px;">
+                <button class="Page-Select-Button" onclick="design()" style="width: 100%; text-align: left; cursor: pointer; background: transparent; border: none; outline: none;">
+                    <a class="Page-Select" style="color: grey; margin: 0; font-size: 15px; display: block;">3D Design Portfolio</a>
+                </button>
+            </div>
+            <div style="padding: 16px;">
+                <button class="Page-Select-Button" onclick="woodworking()" style="width: 100%; text-align: left; cursor: pointer; background: transparent; border: none; outline: none;">
+                    <a class="Page-Select" style="color: grey; margin: 0; font-size: 15px; display: block;">Woodworking</a>
+                </button>
+            </div>
+        </div>
+    </div>
 </body>
 </html>

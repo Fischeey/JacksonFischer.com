@@ -8,7 +8,7 @@
     <link rel="stylesheet" href="./slideshow.css">
     <link rel="stylesheet" href="./style-design.css">
     <script src="/main.js"></script>
-    <script src="slideshow.js"></script>
+        <script src="slideshow.js" defer></script>
 </head>
 <body id="Body" class="Body" style="background-color: #2D3339;">
     <div id="Header" class="Header" style="position: fixed !important; top: 0; left: 0; width: 100vw !important; z-index: 100; background-color: #1B1F22 !important;"> 
@@ -61,7 +61,9 @@
                 <div class="design-intro-content">
                     <a class="sectionTitles">Blender and 3D Design</a>
                     <a class="BodyText">
-                        I began using Blender during my sophomore year of high school when I was 15. While I don't use it as frequently today as I have moved on to other pursuits, over the years I utilized it for direct modeling, digital sculpting, geometry node development, texturing, and a small amount of visual effects. A selection of these projects is showcased below.
+I began using Blender during my sophomore year of high school when I was 15. While I don't use it as frequently today since I have 
+moved on to other pursuits, over the years I utilized it for direct modeling, digital sculpting, geometry node development, texturing,
+ and a small amount of visual effects. A selection of these projects is showcased below.
                     </a>
                 </div>
             </section>
@@ -125,9 +127,14 @@
                     </div>
 
                     <a class="BodyText" style="text-align: center; margin-top: 10px; font-size: 16px;">
-                        The spaceship is by far my most complex and polished project, requiring several months and multiple iterations to complete. The final product was well worth the effort, featuring fully realized texturing with distinct color palettes for various components and a fully modeled interior. While some sections incorporate more intricate textures, applying realistic textures to large surface areas like the wings and hull presented a unique challenge.<br><br>
-                        Every part of the ship was designed with functionality in mind—from the wing piping and rotating thrusters to the interior oxygen systems and onboard laboratory. Most components of the final build can easily be adapted for other projects, such as interior props or primary propulsion units.<br><br>
-                        Another major feature is the wing-mounted cannons, engineered with a parent-child structure so they can be easily and realistically oriented, as demonstrated in the video.
+                        The spaceship is by far my most complex and polished project, requiring several months and multiple iterations 
+                        to complete. The final product was well worth the effort, featuring fully realized texturing with distinct color 
+                        palettes for various components and a fully modeled interior. While some sections incorporate more intricate textures, 
+                        applying realistic textures to large surface areas like the wings and hull presented a unique challenge. Every part of the 
+                        ship was designed with functionality in mind—from the wing piping and rotating thrusters to the interior oxygen systems and 
+                        onboard laboratory. Most components of the final build can easily be adapted for other projects, such as interior props or 
+                        primary propulsion units. Another major feature is the wing-mounted cannons, engineered with a parent-child structure so 
+                        they can be easily and realistically oriented, as demonstrated in the video.
                     </a>
                 </div>
             </section>
@@ -176,34 +183,37 @@
             </div>
 
             <a class="BodyText" style="text-align: center; margin-top: 10px; font-size: 16px;">
-                The astronaut project was developed alongside the spaceship project as part of the same thematic universe, allowing elements like the spacesuit design to appear in both. However, this project represents a distinct shift in technique, utilizing 3D sculpting tools rather than traditional hard-surface modeling. Sculpting is an exceptionally demanding discipline that required numerous attempts before achieving a high-quality result. The most challenging aspect was undoubtedly the face and head, as capturing natural human features is notoriously difficult.<br><br>
-                The entire model—including the facial structure and eyes—has been fully rigged, allowing it to be effectively posed into dynamic stances like the one shown here.
+The astronaut project was developed alongside the spaceship project as part of the same thematic universe, 
+allowing elements like the spacesuit design to appear in both. However, this project represents a distinct shift 
+in technique, utilizing 3D sculpting tools rather than traditional hard-surface modeling. Sculpting is an exceptionally
+ demanding discipline that required numerous attempts before achieving a high-quality result. The most challenging 
+ aspect was undoubtedly the face and head, as capturing natural human features is notoriously difficult. The entire model—including the facial structure and eyes—has been fully rigged, allowing it to be effectively posed into dynamic stances like the one shown here.
             </a>
         </div>
     </section>
 
-    <!-- 4. Offroad Car Panel -->
+        <!-- 4. Offroad Car Panel -->
     <section class="snap-panel">
         <div class="panel-content">
-            <a class="sectionTitles">offroad car</a>
+            <a class="sectionTitles">Off-Road Car</a>
             <hr style="display: block; margin-top: 0.5em; margin-bottom: 0.5em; margin-left: auto; margin-right: auto; border-style: inset; border-width: 1px; width: 100%;">
             
             <div class="slideshow-container" id="car slideshow container">
                 <div class="mySlidesCar fade" style="display:block">
                     <img src="images/car/car base viewport.jpg">
-                    <div class="text">car caption 1</div>
+                    <div class="text">Car Base Viewport</div>
                 </div>
                 <div class="mySlidesCar fade">
                     <img src="images/car/car base render.jpg">
-                    <div class="text">car caption 2</div>
+                    <div class="text">Car Base Render</div>
                 </div>
                 <div class="mySlidesCar fade">
                     <img src="images/car/car garage viewport.jpg">
-                    <div class="text">car caption 3</div>
+                    <div class="text">Garage Environment Viewport</div>
                 </div>
                 <div class="mySlidesCar fade">
                     <img src="images/car/car garage render.jpg">
-                    <div class="text">car caption 4</div>
+                    <div class="text">Garage Environment Render</div>
                 </div>
                 <a class="prev" onclick="plusSlides(-1, 2)">&#10094;</a>
                 <a class="next" onclick="plusSlides(1, 2)">&#10095;</a>
@@ -216,58 +226,58 @@
             </div>
 
             <a class="BodyText" style="text-align: center; margin-top: 10px; font-size: 16px;">
-                the car was a great project for getting used to things like creating a smooth hard body object based of combining refernce images, this specific
-                car is based off a comboniation of several cars such as the lancia stratos for the body and rear, amd the 1975 FIAT x1/9 and 1975 citroen DS 23
-                for the front frame, i also used popup headlights which were very common for a while, but are iconic on miatas.<br><br>
-                this project i focused a lot on creating realisitic textures both for the car and the surrounding garage, thats why you see the racing stripes,
-                wings, and stickers on the body
-            </a>
+                This car project served as an excellent exercise in mastering smooth, hard-surface bodywork by referencing and
+                 combining multiple vehicle designs. The body and rear draw inspiration from the Lancia Stratos, while the front 
+                 frame incorporates elements from the 1975 Fiat X1/9 and the 1975 Citroën DS 23. It also features iconic pop-up headlights,
+                  which were once widespread and remain legendary on cars like the Mazda Miata. In this project, I focused heavily on 
+                  crafting realistic textures for both the vehicle and its surrounding garage environment, highlighted by custom racing 
+                  stripes, aerodynamic wings, and body decals.
+                        </a>
         </div>
     </section>
 
     <!-- 5. House Panel -->
     <section class="snap-panel">
         <div class="panel-content">
-            <a class="sectionTitles">house</a>
+            <a class="sectionTitles">House</a>
             <hr style="display: block; margin-top: 0.5em; margin-bottom: 0.5em; margin-left: auto; margin-right: auto; border-style: inset; border-width: 1px; width: 100%;">
             
             <div class="slideshow-container" id="house slideshow container">
                 <div class="mySlidesHouse fade" style="display:block">
                     <img src="images/house/house1.jpg">
-                    <div class="text">house caption 1</div>
+                    <div class="text">House Kitchen</div>
                 </div>
                 <div class="mySlidesHouse fade">
                     <img src="images/house/house2.jpg">
-                    <div class="text">house caption 2</div>
+                    <div class="text">House Entryway</div>
                 </div>
                 <div class="mySlidesHouse fade">
                     <img src="images/house/house3.jpg">
-                    <div class="text">house caption 3</div>
+                    <div class="text">House living room</div>
                 </div>
                 <div class="mySlidesHouse fade">
                     <img src="images/house/house4.jpg">
-                    <div class="text">house caption 4</div>
+                    <div class="text">House Bedroom</div>
                 </div>
                 <div class="mySlidesHouse fade">
                     <img src="images/house/house5.jpg">
-                    <div class="text">house caption 5</div>
+                    <div class="text">House Bathroom</div>
                 </div>
-// ... existing code ...
                 <div class="mySlidesHouse fade">
                     <img src="images/house/house6.jpg">
-                    <div class="text">house caption 6</div>
+                    <div class="text">House Office 1</div>
                 </div>
                 <div class="mySlidesHouse fade">
                     <img src="images/house/house7.jpg">
-                    <div class="text">house caption 7</div>
+                    <div class="text">House Office 2</div>
                 </div>
                 <div class="mySlidesHouse fade">
                     <img src="images/house/house8.jpg">
-                    <div class="text">house caption 8</div>
+                    <div class="text">House Exterior 1</div>
                 </div>
                 <div class="mySlidesHouse fade">
                     <img src="images/house/house9.jpg">
-                    <div class="text">house caption 9</div>
+                    <div class="text">House Exterior 2</div>
                 </div>
                 <a class="prev" onclick="plusSlides(-1, 3)">&#10094;</a>
                 <a class="next" onclick="plusSlides(1, 3)">&#10095;</a>
@@ -285,11 +295,11 @@
             </div>
 
             <a class="BodyText" style="text-align: center; margin-top: 10px; font-size: 16px;">
-                the house was the first large project i undertook, i first began it with just the hard shapes of the frame and basic blocky furniture but over
-                the years i slowly upgraded it with the better kitchen, furniture, and other rooms. it is only partly textures which is why rendered view is not
-                displayed here, the main texture i created was a wooden floor texture by hand.<br>
-                the entire house featurtes a living area, tv area, entryway, kitchen, outside patio, bedroom, bathroom, office, and workshop. however it still
-                looks very empty, this is mainly because it was my first major project and i wasnt as good back then
+                The house was the first large project I undertook. I first began it with just the hard shapes of the frame and basic blocky furniture, 
+                but over the years I slowly upgraded it with a better kitchen, furniture, and other rooms. It is only partly textured, which is why a 
+                rendered view is not displayed here; the main texture I created by hand was the wooden floor. The entire house features a living area, 
+                TV area, entryway, kitchen, outside patio, bedroom, bathroom, office, and workshop. However, it still looks very empty—mainly because it 
+                was my first major project and I wasn't as skilled back then.
             </a>
         </div>
     </section>
@@ -297,37 +307,37 @@
     <!-- 6. Geometry Node Projects Panel -->
     <section class="snap-panel">
         <div class="panel-content">
-            <a class="sectionTitles">geometry node projects</a>
+            <a class="sectionTitles">Geometry Node Projects</a>
             <hr style="display: block; margin-top: 0.5em; margin-bottom: 0.5em; margin-left: auto; margin-right: auto; border-style: inset; border-width: 1px; width: 100%;">
             
             <div class="slideshow-container" id="geo slideshow container">
                 <div class="mySlidesGeoNodes fade" style="display:block">
                     <img src="images/geometry nodes/fence.png">
-                    <div class="text">geo caption 1</div>
+                    <div class="text">GeoNode Fence</div>
                 </div>
                 <div class="mySlidesGeoNodes fade">
                     <img src="images/geometry nodes/fence geo node settings.png">
-                    <div class="text">geo caption 2</div>
+                    <div class="text">GeoNode Fence Controls</div>
                 </div>
                 <div class="mySlidesGeoNodes fade">
                     <img src="images/geometry nodes/string1.png">
-                    <div class="text">geo caption 3</div>
+                    <div class="text">GeoNode String 1</div>
                 </div>
                 <div class="mySlidesGeoNodes fade">
                     <img src="images/geometry nodes/string2.png">
-                    <div class="text">geo caption 4</div>
+                    <div class="text">GeoNode String 2</div>
                 </div>
                 <div class="mySlidesGeoNodes fade">
                     <img src="images/geometry nodes/string3.png">
-                    <div class="text">geo caption 5</div>
+                    <div class="text">GeoNode String 3</div>
                 </div>
                 <div class="mySlidesGeoNodes fade">
                     <img src="images/geometry nodes/river viewport.png">
-                    <div class="text">geo caption 6</div>
+                    <div class="text">GeoNode River Viewport</div>
                 </div>
                 <div class="mySlidesGeoNodes fade">
                     <img src="images/geometry nodes/river render.png">
-                    <div class="text">house caption 7</div>
+                    <div class="text">GeoNode River Rendered</div>
                 </div>
                 <a class="prev" onclick="plusSlides(-1, 4)">&#10094;</a>
                 <a class="next" onclick="plusSlides(1, 4)">&#10095;</a>
@@ -343,12 +353,11 @@
             </div>
 
             <a class="BodyText" style="text-align: center; margin-top: 10px; font-size: 16px;">
-                this and the next few sections are about geometry nodes which is a system that allows modular creating of objects rather than hand making<br><br>
-                the first project shown is a procedural fence which takes a curve and projects it onto a plane to create a easily movable fence, it also has
-                editable settings like post distance, amount of horizontal slats and many more<br><br>
-                the second example is a thread/string generator which twists threads around a curve and can also be editied with various setting such as a
-                fray point, as shown in the fifth image<br>
-                thirdly is a plane with vegetation and rocks which automatically adapt to a river which is attatched to a curve
+                This and the next few sections are about geometry nodes, which is a system that allows for the modular creation of objects rather than hand-modeling. 
+                The first project shown is a procedural fence which takes a curve and projects it onto a plane to create an easily movable fence. It also has editable settings like post distance, 
+                the amount of horizontal slats, and many more. The second example is a thread/string generator which twists threads around a curve and can also be edited with various settings, 
+                such as a fray point (as shown in the fifth image).
+                 Thirdly, there is a plane featuring vegetation and rocks that automatically adapt to a river attached to a curve.
             </a>
         </div>
     </section>
@@ -356,25 +365,25 @@
     <!-- 7. Geometry Node Building Panel -->
     <section class="snap-panel">
         <div class="panel-content">
-            <a class="sectionTitles">geometry node building</a>
+            <a class="sectionTitles">Geometry Node Building</a>
             <hr style="display: block; margin-top: 0.5em; margin-bottom: 0.5em; margin-left: auto; margin-right: auto; border-style: inset; border-width: 1px; width: 100%;">
             
             <div class="slideshow-container" id="building slideshow container">
                 <div class="mySlidesBuilding fade" style="display:block">
                     <img src="images/building/building1.png">
-                    <div class="text">building caption 1</div>
+                    <div class="text">Cyberpunk Building</div>
                 </div>
                 <div class="mySlidesBuilding fade">
                     <img src="images/building/building2.png">
-                    <div class="text">building caption 2</div>
+                    <div class="text">Blob Building</div>
                 </div>
                 <div class="mySlidesBuilding fade">
                     <img src="images/building/building geonode.png">
-                    <div class="text">building caption 3</div>
+                    <div class="text">Node Setup</div>
                 </div>
                 <div class="mySlidesBuilding fade">
                     <img src="images/building/building nodes.png">
-                    <div class="text">building caption 4</div>
+                    <div class="text">Building Node Controls</div>
                 </div>
                 <a class="prev" onclick="plusSlides(-1, 5)">&#10094;</a>
                 <a class="next" onclick="plusSlides(1, 5)">&#10095;</a>
@@ -387,10 +396,9 @@
             </div>
 
             <a class="BodyText" style="text-align: center; margin-top: 10px; font-size: 16px;">
-                this project is a procedural building generator also based on a geoemetry node system. while this is designed to create skyscrapers specifically
-                it is also able to make shorter and wider buildings. its capable of making buildings in several styles such as the more cyberpunk style in
-                the first image, or the more modern/futuristic style in the second image.<br><br>
-                the third image shows what one of these geometry node setups looks like in the editor
+This project is a procedural building generator also based on a geometry node system. While designed specifically to create skyscrapers, 
+it is also able to make shorter and wider buildings. It's capable of making buildings in several styles, such as the cyberpunk style in the
+ first image or the modern/futuristic style in the second image. The third image shows what one of these geometry node setups looks like in the editor.
             </a>
         </div>
     </section>
@@ -398,41 +406,41 @@
     <!-- 8. Geometry Node Rocks Panel -->
     <section class="snap-panel">
         <div class="panel-content">
-            <a class="sectionTitles">geometry node rocks</a>
+            <a class="sectionTitles">Geometry Node Rocks</a>
             <hr style="display: block; margin-top: 0.5em; margin-bottom: 0.5em; margin-left: auto; margin-right: auto; border-style: inset; border-width: 1px; width: 100%;">
             
             <div class="slideshow-container" id="rock slideshow container">
                 <div class="mySlidesRock fade" style="display:block">
                     <img src="images/rocks/sharp rock.png">
-                    <div class="text">rock caption 1</div>
+                    <div class="text">Sharp Rock</div>
                 </div>
                 <div class="mySlidesRock fade">
                     <img src="images/rocks/lumpy.png">
-                    <div class="text">rock caption 2</div>
+                    <div class="text">Round Rock</div>
                 </div>
                 <div class="mySlidesRock fade">
                     <img src="images/rocks/extralumpy.png">
-                    <div class="text">rock caption 3</div>
+                    <div class="text">Lumpy Rock</div>
                 </div>
                 <div class="mySlidesRock fade">
                     <img src="images/rocks/round rock.png">
-                    <div class="text">rock caption 4</div>
+                    <div class="text">Extra Round Rock</div>
                 </div>
                 <div class="mySlidesRock fade">
                     <img src="images/rocks/ore.png">
-                    <div class="text">rock caption 5</div>
+                    <div class="text">Ore Rock</div>
                 </div>
                 <div class="mySlidesRock fade">
                     <img src="images/rocks/shale.png">
-                    <div class="text">rock caption 6</div>
+                    <div class="text">Flat Shale</div>
                 </div>
                 <div class="mySlidesRock fade">
                     <img src="images/rocks/asteroid.png">
-                    <div class="text">rock caption 7</div>
+                    <div class="text">Asteroid</div>
                 </div>
                 <div class="mySlidesRock fade">
                     <img src="images/rocks/asteroid nodes.png">
-                    <div class="text">rock caption 8</div>
+                    <div class="text">Astroid Node Setup</div>
                 </div>
                 <a class="prev" onclick="plusSlides(-1, 6)">&#10094;</a>
                 <a class="next" onclick="plusSlides(1, 6)">&#10095;</a>
@@ -449,11 +457,11 @@
             </div>
 
             <a class="BodyText" style="text-align: center; margin-top: 10px; font-size: 16px;">
-                the procedural rock generaetor is eawsily the most technically difficult project i have done as the amount of geometry node dealings was
-                increadibly high, each rock has its own very complicated system for generation, as can be seen on slide 8, this is the geometry node setup for just
-                creating the asteroid rock type<br>
-                one of the most complicated is the flat shale type as it is based on taking from a voronoi image which is randomized to get the 2d plane which
-                is then extruded upwards, this might sound simple in writing but is very complex in execution
+                The procedural rock generator is easily the most technically difficult project I have done, as the complexity of the 
+                geometry nodes was incredibly high. Each rock has its own very complicated generation system. As seen on slide 8, 
+                this is the geometry node setup for just creating the asteroid rock type. One of the most complicated is the flat 
+                shale type, as it relies on a randomized Voronoi texture to shape a 2D plane that is then extruded upwards. 
+                This might sound simple in writing, but it is very complex in execution.
             </a>
         </div>
     </section>
@@ -461,29 +469,29 @@
     <!-- 9. Weapons Panel -->
     <section class="snap-panel">
         <div class="panel-content">
-            <a class="sectionTitles">weaopons</a>
+            <a class="sectionTitles">Weapons</a>
             <hr style="display: block; margin-top: 0.5em; margin-bottom: 0.5em; margin-left: auto; margin-right: auto; border-style: inset; border-width: 1px; width: 100%;">
             
             <div class="slideshow-container" id="weapons slideshow container">
                 <div class="mySlidesWeapons fade" style="display:block">
                     <img src="images/weapons/pistol.png">
-                    <div class="text">pistol</div>
+                    <div class="text">Pistol</div>
                 </div>
                 <div class="mySlidesWeapons fade">
                     <img src="images/weapons/rifle.png">
-                    <div class="text">rifle</div>
+                    <div class="text">Rifle</div>
                 </div>
                 <div class="mySlidesWeapons fade">
                     <img src="images/weapons/scopes.png">
-                    <div class="text">scopes</div>
+                    <div class="text">Scopes</div>
                 </div>
                 <div class="mySlidesWeapons fade">
                     <img src="images/weapons/shotgun.png">
-                    <div class="text">shotgun</div>
+                    <div class="text">Shotgun</div>
                 </div>
                 <div class="mySlidesWeapons fade">
                     <img src="images/weapons/knife.png">
-                    <div class="text">knife</div>
+                    <div class="text">Knife</div>
                 </div>
                 <a class="prev" onclick="plusSlides(-1, 7)">&#10094;</a>
                 <a class="next" onclick="plusSlides(1, 7)">&#10095;</a>
@@ -497,14 +505,19 @@
             </div>
 
             <a class="BodyText" style="text-align: center; margin-top: 10px; font-size: 16px;">
-                one of the main ways that i imporved was through building thses weaopns as they are small solid objects which can be based on an image
-                this would mark the turning point to where i could eventually make something as good as the spaceship at the top as the hard modeling skills
-                would have been developed<br><br>
-                these weapons are also able to be used in creating video games which was one of the things that initally got me into 3d-design
-            </a>
+               One of the main ways that I improved was through building these weapons, as they are small, solid objects that can be modeled directly from reference images.
+                This marked the turning point where I developed the hard-surface modeling skills needed to eventually create something as complex as the spaceship at the top of the page. 
+                These weapons can also be used in video games, which was one of the things that initially got me into 3D design.
+                        </a>
         </div>
     </section>
             </main>
+
+            <!-- Horizontal Panel Navigation Buttons & Indicator -->
+            <button class="horizontal-nav-btn prev-panel-btn" onclick="scrollPanels(-1)" title="Previous Section">&#10094;</button>
+            <button class="horizontal-nav-btn next-panel-btn" onclick="scrollPanels(1)" title="Next Section">&#10095;</button>
+            <div id="panelIndicator" class="panel-indicator-badge">1 / 8</div>
+
             <!-- Fixed Footer at bottom -->
     <footer style="position: fixed; bottom: 0; left: 0; background-color: #1B1F22; border-top: solid 1px grey; padding: 10px 24px; font-size: 13px; color: #ffffff; display: flex; justify-content: space-between; align-items: center; width: 100vw; box-sizing: border-box; z-index: 100;">
         <p style="margin: 0; font-style: italic; color: rgba(255, 255, 255, 0.8);">This website was created in part with AI code.</p>

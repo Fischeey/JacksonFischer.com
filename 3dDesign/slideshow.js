@@ -22,6 +22,32 @@ function showSlides(n, no) {
   x[slideIndex[no]-1].style.display = "block";  
 }
 
-// window.addEventListener('load', function() {
-//   currentSlide(1)
-// });
+// Function to scroll between horizontal panels and update indicator
+function scrollPanels(direction) {
+    const container = document.querySelector('.panels-scroll');
+    if (!container) return;
+    const panelWidth = container.clientWidth;
+    container.scrollBy({ left: direction * panelWidth, behavior: 'smooth' });
+}
+
+// Update panel indicator on scroll
+document.addEventListener('DOMContentLoaded', () => {
+    const container = document.querySelector('.panels-scroll');
+    const indicator = document.getElementById('panelIndicator');
+    if (!container || !indicator) return;
+
+    const panels = container.querySelectorAll('.snap-panel');
+    
+    container.addEventListener('scroll', () => {
+        const scrollLeft = container.scrollLeft;
+        const panelWidth = container.clientWidth;
+        const currentIndex = Math.round(scrollLeft / panelWidth) + 1;
+        indicator.textContent = `${currentIndex} / ${panels.length}`;
+        
+        // Hide/show left/right nav buttons at edges
+        const prevBtn = document.querySelector('.prev-panel-btn');
+        const nextBtn = document.querySelector('.next-panel-btn');
+        if (prevBtn) prevBtn.style.opacity = scrollLeft <= 10 ? '0.3' : '1';
+        if (nextBtn) nextBtn.style.opacity = scrollLeft >= (panels.length - 1) * panelWidth - 10 ? '0.3' : '1';
+    });
+});

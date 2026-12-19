@@ -77,10 +77,10 @@ body.Body {
     height: 100%;
     display: flex;
     flex-direction: column;
-    justify-content: center;
+    justify-content: flex-start;
     align-items: center;
     box-sizing: border-box;
-    padding: 20px 24px 60px;
+    padding: 60px 24px 60px;
     position: relative;
     overflow-y: auto;
 }
@@ -117,4 +117,66 @@ body.Body {
     object-fit: contain;
     display: block;
     margin: auto;
+}
+
+/* Horizontal Panel Navigation Buttons */
+.horizontal-nav-btn {
+    position: fixed;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 90;
+    background-color: rgba(27, 31, 34, 0.7);
+    color: white;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    padding: 16px 12px;
+    font-size: 20px;
+    cursor: pointer;
+    border-radius: 4px;
+    transition: background-color 0.2s, opacity 0.2s;
+    user-select: none;
+}
+
+.horizontal-nav-btn:hover {
+    background-color: rgba(0, 123, 255, 0.8);
+}
+
+.prev-panel-btn {
+    left: 12px;
+}
+
+.next-panel-btn {
+    right: 12px;
+}
+
+/* Panel Counter / Indicator Badge */
+.panel-indicator-badge {
+    position: fixed;
+    bottom: 50px;
+    right: 24px;
+    z-index: 90;
+    background-color: rgba(0, 0, 0, 0.6);
+    color: white;
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: 500;
+    letter-spacing: 1px;
+    pointer-events: none;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+/* Right edge gradient indicator on container */
+.panels-scroll {
+    position: relative;
+}
+.panels-scroll::after {
+    content: '';
+    position: fixed;
+    top: 0;
+    right: 0;
+    width: 30px;
+    height: 100vh;
+    background: linear-gradient(to left, rgba(0,0,0,0.25), transparent);
+    pointer-events: none;
+    z-index: 80;
 }

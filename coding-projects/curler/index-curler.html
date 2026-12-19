@@ -88,16 +88,57 @@
         border-width: 1px;">
 
 
-        <div id = "spaceshiptext8" class="text">curler</div>
 
 
 
-        <a class="BodyText">
+                <a class="BodyText">
             curler 
-            
         </a>
         <br>
-        <a class="BodyText" href="https://github.com/Fischeey/fic-lio">GitHub</a>
+        <p>Curler is a shell script program that repeatedly attempts to access web server urls and detects whether they are valid</p><br><br>
+<strong>How Curler Works:</strong> Starting from a seed URL, Curler recursively traverses discovered links while tracking visited nodes using either a <strong>dictionary set</strong> (storing metadata & statuses) or a <strong>raw numerical set</strong> (lightweight hash tracking). It validates whether pages exist using both <strong>response status codes</strong> (HTTP codes like 200/404) and deep <strong>web content inspection</strong> (analyzing page signatures and body text).
+                <!-- ASCII / SVG Functional Diagram for Curler -->
+        <div style="margin: 24px 0; padding: 20px; background-color: var(--ficlio-accent); border: 1px solid var(--ficlio-border); border-radius: 8px; overflow-x: auto; display: flex; flex-direction: column; align-items: center; text-align: center;">
+            <div style="font-family: 'Geist Mono', monospace; font-size: 13px; line-height: 1.4; color: var(--ficlio-text); white-space: pre; display: inline-block; text-align: left;">
+┌─────────────────────────────────────────────────────────────────────────────┐
+│                       CURLER PROGRAM ARCHITECTURE                           │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+  [ Target Website / Seed URL ]
+                │
+                ▼
+  ┌───────────────────────────┐     ┌───────────────────────────────────┐
+  │   RECURSIVE SCRAPER       │◄────┤  TRACKING SET (Deduplication)     │
+  │   (DFS / BFS Traversal)   │     │  • Dict Set {url: status}         │
+  └─────────────┬─────────────┘     │  • Raw Numerical Set {hashes}     │
+                │                   └───────────────────────────────────┘
+                ▼
+  ┌─────────────────────────────────────────────────────────────────────┐
+  │                        HTTP REQUEST & FETCH                         │
+  └─────────────────────────────┬───────────────────────────────────────┘
+                                │
+         ┌──────────────────────┴──────────────────────┐
+         ▼                                             ▼
+┌──────────────────────────────────┐        ┌──────────────────────────────────┐
+│      DETECTION BY CODE           │        │     DETECTION BY CONTENT         │
+│  • Status Codes (200, 404, 403)  │        │  • Keyword & Pattern Matching    │
+│  • Redirects & Header Validation │        │  • DOM / Error Signature Parsing │
+└────────────────┬─────────────────┘        └────────────────┬─────────────────┘
+                 │                                           │
+                 └──────────────────────┬────────────────────┘
+                                        ▼
+                        ┌─────────────────────────────────┐
+                        │      DISCOVERED VALID PAGES     │
+                        │      (Listed As Output File)    │
+                        └─────────────────────────────────┘
+            </div>
+            <div style="margin-top: 16px; font-family: 'Geist', sans-serif; font-size: 13px; color: var(--ficlio-text); max-width: 750px; text-align: center;">
+                
+            </div>
+        </div>
+
+        <br>
+        <a class="BodyText" href="https://github.com/Fischeey/curler">GitHub</a>
 
         </div>
 
