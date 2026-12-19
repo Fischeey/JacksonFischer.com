@@ -36,26 +36,9 @@ function resume() {
 function nationsim() {
     window.open("/coding-projects/nation-sim/index-nationsim.html", "_self");
 }
-// function secret() {
-//     window.open("http://x.jacksonfischer.com","_self");
-// }
-
-// function toString(letters) {
-//     str = "";
-//     letters.forEach(char => {
-//         str += char;
-//     });
-//     return str;
-// }
-// let randomLet = true
-// let letters = ["a","a","a","a","a","a","a","a"]
-// let abc = ["a","b","c","d","e","f","g","h","i","j","k","l","m","n","o","p","q","r","s","t","u","v","w","x","y","z",]
-// function x() {
-//     for (let i = 0; i < 8; i++) {
-//         curLet = 0;
-//         curLet = Math.floor(Math.random() * 8);
-//         letters[curLet] = abc[Math.floor(Math.random() * 26)]
-//         document.getElementById("Page-Select4").innerHTML = toString(letters);
-//     }
-//     window.setTimeout(x, 30);
-//   }
+function curler() {
+    window.open("/coding-projects/curler/index-curler.html", "_self");
+}
+function drone() {
+    window.open("/coding-projects/drone-sim/index-drone.html", "_self");
+}

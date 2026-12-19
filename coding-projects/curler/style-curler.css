@@ -1,0 +1,112 @@
+:root {
+    --ficlio-border: #2f0e07;
+    --ficlio-accent: #a1a499;
+    --ficlio-text: #2f0e07;
+    --ficlio-header: #9c9583;
+    --ficlio-background: #e2d4b7;
+}
+
+body.Body {
+    background-color: var(--ficlio-background);
+    color: var(--ficlio-text);
+    font-family: Geist, ui-sans-serif, system-ui, sans-serif;
+}
+
+.Header.solid-header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+    box-sizing: border-box;
+    background-color: var(--ficlio-header);
+    border-bottom: 1px solid var(--ficlio-border);
+    box-shadow: none;
+}
+
+#Header .Website-Title {
+    color: var(--ficlio-text);
+}
+
+.Header.solid-header .Menu-Button {
+    border-right-color: var(--ficlio-border);
+}
+
+.Dropdown.solid-dropdown {
+    background-color: var(--ficlio-accent);
+    border-right: 1px solid var(--ficlio-border);
+    border-bottom: 1px solid var(--ficlio-border);
+    box-shadow: none;
+}
+
+.Menu-Dropdown > .Dropdown.solid-dropdown:last-child {
+    border-radius: 0 0 8px 8px;
+}
+
+.project-navigation {
+    display: none;
+}
+
+.project-navigation-button {
+    display: grid;
+    place-items: center;
+    width: 36px;
+    height: 32px;
+    padding: 0;
+    border: 1px solid var(--ficlio-border);
+    border-radius: 6px;
+    background: var(--ficlio-accent);
+    color: var(--ficlio-text);
+    cursor: pointer;
+}
+
+.project-navigation-button svg {
+    width: 20px;
+    height: 20px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.project-navigation-title {
+    color: var(--ficlio-text);
+    font-size: 14px;
+    white-space: nowrap;
+}
+
+@media (min-width: 860px) {
+    .project-navigation {
+        position: absolute;
+        top: 8px;
+        left: 332px;
+        display: flex;
+        align-items: center;
+        gap: 8px;
+    }
+}
+
+.Page-Select-Button:hover .Page-Select,
+.Menu-Dropdown-Button-Div:hover .Current-Page-Text {
+    color: var(--ficlio-text) !important;
+}
+
+.Page-Select-Button:hover .Dash,
+.Menu-Dropdown-Button-Div:hover .Menu-Dropdown-Icon {
+    stroke: var(--ficlio-text) !important;
+}
+
+.mainbody,
+.BodyText,
+.sectionTitles,
+.text {
+    color: var(--ficlio-text);
+}
+
+.BodyText[href]:hover {
+    color: var(--ficlio-text);
+}
+
+.mainbody hr {
+    border-color: var(--ficlio-border);
+}

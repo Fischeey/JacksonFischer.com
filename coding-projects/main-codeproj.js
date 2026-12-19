@@ -9,6 +9,14 @@ ficlioDiv.addEventListener("click", function() {
     ficlio();
 });
 
+const curlerDiv = document.getElementById("curlerDiv");
+curlerDiv.addEventListener("click", function() {
+    curler();
+});
+const droneDiv = document.getElementById("droneDiv");
+droneDiv.addEventListener("click", function() {
+    drone();
+});
 
 //content for canvas backgroun ascii display
 var ge = Object.defineProperty;
