@@ -5,9 +5,29 @@ body {
     display: flex;
     flex-direction: column;
     align-items: center;
-    padding: 85px 25px 25px;
+    padding: 85px 0 0 0;
     margin: 0;
     gap: 20px;
+    box-sizing: border-box;
+    width: 100%;
+    overflow-x: hidden;
+}
+
+html body {
+    height: auto;
+    min-height: 100vh;
+}
+
+#appLayoutContainer, #controlPanel, #nationPanel, footer {
+    width: 100%;
+    max-width: 1700px;
+    padding-left: 25px;
+    padding-right: 25px;
+    box-sizing: border-box;
+}
+
+footer {
+    margin-top: auto;
 }
 .Header.solid-header {
     position: fixed;
@@ -68,7 +88,7 @@ body {
     .project-navigation {
         position: absolute;
         top: 8px;
-        right: 300px;
+        left: 332px;
         display: flex;
         align-items: center;
         gap: 8px;
@@ -152,11 +172,13 @@ button:hover {
     border-radius: 8px;
     width: 100%;
     max-width: 950px;
+    flex-shrink: 0;
     box-shadow: 0 10px 30px rgba(127,85,57,0.15);
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
     gap: 15px 20px;
     transition: max-height 0.3s ease, padding 0.3s ease;
+    max-height: 2500px;
     overflow: hidden;
     color: #4a3525;
 }
@@ -249,11 +271,13 @@ hr {
     border-radius: 8px;
     width: 100%;
     max-width: 950px;
+    flex-shrink: 0;
     box-shadow: 0 10px 30px rgba(127,85,57,0.15);
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
     gap: 15px 20px;
     transition: max-height 0.3s ease, padding 0.3s ease;
+    max-height: 2500px;
     overflow: hidden;
     color: #4a3525;
 }

@@ -79,7 +79,7 @@ body.Body {
     .project-navigation {
         position: absolute;
         top: 8px;
-        right: 300px;
+        left: 332px;
         display: flex;
         align-items: center;
         gap: 8px;

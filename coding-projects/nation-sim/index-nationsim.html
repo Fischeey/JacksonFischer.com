@@ -14,7 +14,7 @@
     <div id="Header" class="Header solid-header">
         <button onclick="MenuDropdown()" id="Menu-Button" class="Menu-Button" style="border-right: solid 1px var(--glass-edge); width: 320px;">
             <div class="Menu-Dropdown-Button-Div">
-                <svg xmlns="http://www.w3.org/2000/svg" class="Menu-Dropdown-Icon" style="stroke: #ede0d4;">
+                <svg xmlns="http://www.w3.org/2000/svg" class="Menu-Dropdown-Icon" style="stroke: #c5a68a;">
                     <line x1="3" y1="12" x2="21" y2="12"></line>
                     <line x1="3" y1="6" x2="21" y2="6"></line>
                     <line x1="3" y1="18" x2="21" y2="18"></line>
@@ -342,7 +342,7 @@
 
 
 <!-- Nation Settings Control Panel (Starts collapsed, reveals upon confirming world settings) -->
-<div id="nationPanel" class="control-panel collapsed" style="display: grid; margin-top: 20px;">
+<div id="nationPanel" class="control-panel collapsed" style="display: none; margin-top: 20px;">
     <div class="panel-header-row" id="nationSettingsHeader">
         <h3 id="nationSettingsTitle">Nation Settings</h3>
         <button id="confirmNationBtn" title="Confirm nation settings">Confirm Nations</button>
@@ -381,6 +381,15 @@
 </div>
 
 <script type="module" src="js/main-nationsim.js"></script>
+</div>
+    <footer style="background-color: #7f5539; border-top: solid 1px #b08968; padding: 10px 24px; font-size: 13px; color: #ede0d4; display: flex; justify-content: space-between; align-items: center; width: 100%; box-sizing: border-box;">
+      <p style="margin: 0; font-style: italic; color: rgba(237, 224, 212, 0.8);">This website was created in part with AI code.</p>
+      <div style="display: flex; gap: 12px; align-items: center;">
+        <span style="font-weight: 500; color: #ede0d4;">JacksonFischer.com</span>
+        <span>•</span>
+        <a href="mailto:jackson@jacksonfischer.com" style="color: inherit; text-decoration: underline;">jackson@jacksonfischer.com</a>
+      </div>
+    </footer>
 
 </body>
 </html>

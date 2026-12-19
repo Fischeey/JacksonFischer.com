@@ -1,7 +1,5 @@
 /* Scroll-snap container styling for horizontal 3D Design panels */
 html {
-    scroll-snap-type: x mandatory;
-    scroll-behavior: smooth;
     width: 100vw;
     height: 100vh;
     overflow: hidden;
@@ -13,14 +11,10 @@ body.Body {
     width: 100vw;
     height: 100vh;
     display: flex;
-    flex-direction: row;
-    overflow-x: auto;
-    overflow-y: hidden;
-    scroll-snap-type: x mandatory;
-    -webkit-overflow-scrolling: touch;
+    flex-direction: column;
+    overflow: hidden;
 }
 
-/* Header needs to remain sticky across the top viewport */
 .Header {
     position: fixed !important;
     top: 0;
@@ -30,22 +24,70 @@ body.Body {
     background-color: #212529 !important;
 }
 
-/* Each scroll snap panel takes up the full viewport width and height below the 48px sticky header */
-.snap-panel, .snap-panel-intro {
+.design-intro {
+    flex: 0 0 auto;
+    width: 100%;
+    margin-top: 48px;
+    padding: 12px 24px;
+    box-sizing: border-box;
+    background-color: rgba(45, 51, 57, 0.95);
+    text-align: center;
+    border-bottom: solid 1px rgba(255, 255, 255, 0.1);
+}
+
+.design-intro-content {
+    max-width: 900px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+}
+
+.design-intro .sectionTitles {
+    margin: 0;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.design-intro .BodyText {
+    max-width: 800px;
+    font-size: 12px;
+    line-height: 1.3;
+}
+
+.panels-scroll {
+    display: flex;
+    flex: 1 1 auto;
+    min-height: 0;
+    width: 100%;
+    overflow-x: auto;
+    overflow-y: hidden;
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
+    -webkit-overflow-scrolling: touch;
+}
+
+.snap-panel {
     scroll-snap-align: start;
     scroll-snap-stop: always;
+    flex: 0 0 100vw;
     width: 100vw;
-    min-height: 100vh;
-    height: 100vh;
+    min-height: 0;
+    height: 100%;
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
     box-sizing: border-box;
-    padding: calc(48px + 20px) 24px 20px 24px;
+    padding: 20px 24px 60px;
     position: relative;
     overflow-y: auto;
-    flex-shrink: 0;
+}
+
+/* Adjust content inside panels */
+.snap-panel .panel-content {
+    margin-top: 0;
 }
 
 /* Content wrapper inside panels */

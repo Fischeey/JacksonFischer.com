@@ -12,8 +12,8 @@
     <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@500;600&display=swap" rel="stylesheet" />
 
     <script type="module" crossorigin src="./main-codeproj.js"></script>
-    <link rel="stylesheet" crossorigin href="./main-codeproj.css">
     <link rel="stylesheet" href="/style.css">
+    <link rel="stylesheet" crossorigin href="./main-codeproj.css">
     <script src="/main.js"></script>
   </head>
     <body id="Body" class="Body" style="background: var(--bg); color: var(--text);">
@@ -117,7 +117,7 @@
       </div>
     </main>
 
-    <footer style="background-color: black; border-top: solid 1px #333; padding: 10px 24px; font-size: 13px; color: #ffffff; display: flex; justify-content: space-between; align-items: center; width: 100%; box-sizing: border-box; margin-top: auto; z-index: 100;">
+    <footer id="Footer" class="Header glass" style="position: relative; top: auto; bottom: auto; margin-top: auto; border-top: solid 1px var(--glass-edge); border-bottom: none; height: 48px; padding: 0 24px; font-size: 13px; color: #ffffff; display: flex; justify-content: space-between; align-items: center; box-sizing: border-box; z-index: 10;">
         <p style="margin: 0; font-style: italic; color: rgba(255, 255, 255, 0.8);">This website was created in part with AI code.</p>
         <div style="display: flex; gap: 12px; align-items: center;">
             <span style="font-weight: 500; color: #ffffff;">JacksonFischer.com</span>
@@ -125,5 +125,22 @@
             <a href="mailto:jackson@jacksonfischer.com" style="color: inherit; text-decoration: underline;">jackson@jacksonfischer.com</a>
         </div>
     </footer>
+     <script>
+      window.addEventListener('wheel', (e) => {
+        const scrollTop = window.scrollY || document.documentElement.scrollTop;
+        const scrollHeight = document.documentElement.scrollHeight;
+        const clientHeight = window.innerHeight;
+        const maxScroll = scrollHeight - clientHeight;
+
+        // If trying to scroll down past the bottom
+        if (scrollTop >= maxScroll && e.deltaY > 0) {
+          e.preventDefault();
+        }
+        // If trying to scroll up past the top
+        else if (scrollTop <= 0 && e.deltaY < 0) {
+          e.preventDefault();
+        }
+      }, { passive: false });
+    </script>
   </body>
 </html>

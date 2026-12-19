@@ -130,7 +130,10 @@ function renderTerrain() {
 function generateNewWorld() {
     updateLabels();
     if (controlPanel) controlPanel.classList.remove('collapsed');
-    if (nationPanel) nationPanel.classList.add('collapsed');
+    if (nationPanel) {
+        nationPanel.classList.add('collapsed');
+        nationPanel.style.display = 'none';
+    }
     
     if (turnEngineBar) {
         turnEngineBar.style.display = 'none';
@@ -233,7 +236,10 @@ function updateNationsAndRender() {
 if (confirmBtn) {
     confirmBtn.addEventListener('click', () => {
         if (controlPanel) controlPanel.classList.add('collapsed');
-        if (nationPanel) nationPanel.classList.remove('collapsed');
+        if (nationPanel) {
+            nationPanel.style.display = 'grid';
+            nationPanel.classList.remove('collapsed');
+        }
         renderTerrain();
     });
 }
