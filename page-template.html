@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#0c111b">
+    <title>Page title | Jackson Fischer</title>
+    <link rel="stylesheet" href="./page-template.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="site-header-inner">
+            <details class="site-menu">
+                <summary class="menu-trigger">
+                    <svg aria-hidden="true" viewBox="0 0 24 24">
+                        <path d="M4 7h16M4 12h16M4 17h16"></path>
+                    </svg>
+                    <span>Around the site</span>
+                    <svg class="menu-chevron" aria-hidden="true" viewBox="0 0 24 24">
+                        <path d="m7 10 5 5 5-5"></path>
+                    </svg>
+                </summary>
+                <nav class="menu-panel" aria-label="Site pages">
+                    <a href="./index.html">Home</a>
+                    <a href="./coding-projects/index-codeproj.html">Coding Projects</a>
+                    <a href="./resume/index-resume.html">Extended Resume</a>
+                    <a href="./3dDesign/index-design.html">3D Design Portfolio</a>
+                    <a href="./woodworking/index-wood.html">Woodworking</a>
+                </nav>
+            </details>
+            <a class="site-brand" href="./index.html">Jackson Fischer<span>.com</span></a>
+        </div>
+    </header>
+
+    <main class="page-shell">
+        <section class="page-intro" aria-labelledby="page-title">
+            <p class="eyebrow">A LITTLE CORNER OF MY SITE</p>
+            <h1 id="page-title">Page title</h1>
+            <p class="page-description">
+                Add a few words here about what this page is and why you made it.
+            </p>
+        </section>
+
+        <section class="content-panel" aria-labelledby="content-title">
+            <h2 id="content-title">Your content</h2>
+            <p>
+                Put the page's text, photos, projects, or whatever you want to share here.
+            </p>
+        </section>
+
+        <!-- Keep this navigation on coding-project pages; update both links and labels. -->
+        <nav class="project-navigation" aria-label="Other coding projects">
+            <a class="project-link project-link-previous" href="./coding-projects/nation-sim/index-nationsim.html">
+                <span class="project-arrow" aria-hidden="true">&larr;</span>
+                <span class="project-name">Nation Sim</span>
+                <span class="project-direction">Previous</span>
+            </a>
+            <a class="project-link project-link-next" href="./coding-projects/ficlio/index-ficlio.html">
+                <span class="project-direction">Next</span>
+                <span class="project-name">Ficlio</span>
+                <span class="project-arrow" aria-hidden="true">&rarr;</span>
+            </a>
+        </nav>
+    </main>
+
+    <footer class="site-footer">
+        <div class="site-footer-inner">
+            <p class="footer-note">This website was created in part with AI code.</p>
+            <div class="footer-links">
+                <span>JacksonFischer.com</span>
+                <a href="mailto:jackson@jacksonfischer.com">Email</a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
