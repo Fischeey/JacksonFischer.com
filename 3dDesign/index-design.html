@@ -3,59 +3,37 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Jackson Fischer</title>
+    <meta name="theme-color" content="#1b1d1e">
+    <title>3D Design Portfolio | Jackson Fischer</title>
     <link rel="stylesheet" href="/style.css">
+    <link rel="stylesheet" href="../page-template.css">
     <link rel="stylesheet" href="./slideshow.css">
     <link rel="stylesheet" href="./style-design.css">
-    <script src="/main.js"></script>
-        <script src="slideshow.js" defer></script>
+    <script src="slideshow.js" defer></script>
 </head>
-<body id="Body" class="Body" style="background-color: #2D3339;">
-    <div id="Header" class="Header" style="position: fixed !important; top: 0; left: 0; width: 100vw !important; z-index: 100; background-color: #1B1F22 !important;"> 
-    <button onclick="MenuDropdown()" id="Menu-Button" class="Menu-Button" style="width: 320px; border-right: solid 1px grey; background-color: #1B1F22;"> 
-    <div class="Menu-Dropdown-Button-Div">
-        <svg xmlns="http://www.w3.org/2000/svg" class="Menu-Dropdown-Icon"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
-        <a class="Current-Page-Text" style="position: absolute; top: -3px; left: 64px;">3D Design Portfolio</a>
-     </div>
-    </button>
-        
-    <a class="Website-Title" onclick="home()" style="position: absolute; top: -3px; right: 0;">JacksonFischer.com</a> 
-    <div style="border-right: solid 1px grey;"></div>
-                <div id="MenuDropdown" class="Menu-Dropdown" style="position: absolute; top: 48px; left: 0; margin-top: -310px; width: 320px;">
-                <div id="Dropdown1" class="Dropdown" style="background-color: #24292D; border-right: solid 1px grey; border-bottom: solid 1px grey; height: 48px;">
-                    <button class="Page-Select-Button" onclick="home()">
-                        <div style="float: left;">
-                            <svg xmlns="http://www.w3.org/2000/svg" class="Dash"><line x1="3" y1="12" x2="21" y2="12"></line></svg>
-                            <a id="Page-Select1" class="Page-Select">Home</a>
-                        </div>
-                    </button>
-                </div>
-                <div id="Dropdown2" class="Dropdown" style="background-color: #24292D; border-right: solid 1px grey; border-bottom: solid 1px grey; height: 48px;">
-                    <button class="Page-Select-Button" onclick="woodworking()">
-                        <div style="float: left;">
-                            <svg xmlns="http://www.w3.org/2000/svg" class="Dash"><line x1="3" y1="12" x2="21" y2="12"></line></svg>
-                            <a id="Page-Select2" class="Page-Select">Woodworking</a>
-                        </div>
-                    </button>
-                </div>
-                <div id="Dropdown3" class="Dropdown" style="background-color: #24292D; border-right: solid 1px grey; border-bottom: solid 1px grey; height: 48px;">
-                    <button class="Page-Select-Button" onclick="resume()">
-                        <div style="float: left;">
-                            <svg xmlns="http://www.w3.org/2000/svg" class="Dash"><line x1="3" y1="12" x2="21" y2="12"></line></svg>
-                            <a id="Page-Select3" class="Page-Select">Extended Resume</a>
-                        </div>
-                    </button>
-                </div>
-                <div id="Dropdown4" class="Dropdown" style="background-color: #24292D; border-right: solid 1px grey; border-bottom: solid 1px grey; border-radius: 0 0 8px 8px; height: 48px;">
-                    <button class="Page-Select-Button" onclick="codingprojects()">
-                        <div style="float: left;">
-                            <svg xmlns="http://www.w3.org/2000/svg" class="Dash"><line x1="3" y1="12" x2="21" y2="12"></line></svg>
-                            <a id="Page-Select4" class="Page-Select">Coding Projects</a>
-                        </div>
-                    </button>
-                </div>
-    </div> 
-    </div>
+<body id="Body" class="Body immersive-page">
+    <header class="site-header">
+        <div class="site-header-inner">
+            <details class="site-menu">
+                <summary class="menu-trigger">
+                    <svg aria-hidden="true" viewBox="0 0 24 24">
+                        <path d="M4 7h16M4 12h16M4 17h16"></path>
+                    </svg>
+                    <span>3D Design Portfolio</span>
+                    <svg class="menu-chevron" aria-hidden="true" viewBox="0 0 24 24">
+                        <path d="m7 10 5 5 5-5"></path>
+                    </svg>
+                </summary>
+                <nav class="menu-panel" aria-label="Site pages">
+                    <a href="../index.html">Home</a>
+                    <a href="../coding-projects/index-codeproj.html">Coding Projects</a>
+                    <a href="../resume/index-resume.html">Extended Resume</a>
+                    <a href="../woodworking/index-wood.html">Woodworking</a>
+                </nav>
+            </details>
+            <a class="site-brand" href="../index.html">JacksonFischer<span>.com</span></a>
+        </div>
+    </header>
 
                         <section class="design-intro">
                 <div class="design-intro-content">
@@ -514,17 +492,18 @@ it is also able to make shorter and wider buildings. It's capable of making buil
             </main>
 
             <!-- Horizontal Panel Navigation Buttons & Indicator -->
-            <button class="horizontal-nav-btn prev-panel-btn" onclick="scrollPanels(-1)" title="Previous Section">&#10094;</button>
-            <button class="horizontal-nav-btn next-panel-btn" onclick="scrollPanels(1)" title="Next Section">&#10095;</button>
+            <button class="horizontal-nav-btn prev-panel-btn" onclick="scrollPanels(-1)" aria-label="Previous section">&#10094;</button>
+            <button class="horizontal-nav-btn next-panel-btn" onclick="scrollPanels(1)" aria-label="Next section">&#10095;</button>
             <div id="panelIndicator" class="panel-indicator-badge">1 / 8</div>
 
-            <!-- Fixed Footer at bottom -->
-    <footer style="position: fixed; bottom: 0; left: 0; background-color: #1B1F22; border-top: solid 1px grey; padding: 10px 24px; font-size: 13px; color: #ffffff; display: flex; justify-content: space-between; align-items: center; width: 100vw; box-sizing: border-box; z-index: 100;">
-        <p style="margin: 0; font-style: italic; color: rgba(255, 255, 255, 0.8);">This website was created in part with AI code.</p>
-        <div style="display: flex; gap: 12px; align-items: center;">
-            <span style="font-weight: 500; color: #ffffff;">JacksonFischer.com</span>
-            <span>•</span>
-            <a href="mailto:jackson@jacksonfischer.com" style="color: inherit; text-decoration: underline;">jackson@jacksonfischer.com</a>
+    <footer class="site-footer">
+        <div class="site-footer-inner">
+            <p class="footer-note">This website was created in part with AI code.</p>
+            <div class="footer-links">
+                <span>JacksonFischer.com</span>
+                <span class="footer-separator" aria-hidden="true">·</span>
+                <a href="mailto:jackson@jacksonfischer.com">jackson@jacksonfischer.com</a>
+            </div>
         </div>
     </footer>
 </body>

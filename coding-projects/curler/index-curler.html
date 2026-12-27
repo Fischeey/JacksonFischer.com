@@ -3,78 +3,42 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Jackson Fischer</title>
+    <title>Curler | Jackson Fischer</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@500;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="/style.css">
+    <link rel="stylesheet" href="../../page-template.css">
     <link rel="stylesheet" href="./style-curler.css">
-    <script src="/main.js"></script>
 </head>
-<body id="Body" class="Body" style="padding-top: 48px; box-sizing: border-box;">
-    <div id="Header" class="Header solid-header">
-        <button onclick="MenuDropdown()" id="Menu-Button" class="Menu-Button" style="border-right: solid 1px #2f0e07; width: 320px;">
-            <div class="Menu-Dropdown-Button-Div">
-                <svg xmlns="http://www.w3.org/2000/svg" class="Menu-Dropdown-Icon" style="stroke: #2f0e07;">
-                    <line x1="3" y1="12" x2="21" y2="12"></line>
-                    <line x1="3" y1="6" x2="21" y2="6"></line>
-                    <line x1="3" y1="18" x2="21" y2="18"></line>
-                </svg>
-                <a class="Current-Page-Text" style="position: absolute; color: #2f0e07; top: -3px; left: 64px;">fic-lio</a>
-             </div>
-        </button>
-        
-        <a class="Website-Title" onclick="home()" style="position: absolute; top: -3px; right: 0;">JacksonFischer.com</a>
-        <div class="project-navigation" role="group" aria-label="Project navigation">
-            <button type="button" class="project-navigation-button" onclick="nationsim()" aria-label="Previous project: Nation Simulation" title="Previous project: Nation Simulation">
-                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true">
-                    <path d="M19 12H5"></path>
-                    <path d="m12 19-7-7 7-7"></path>
-                </svg>
-            </button>
-            <span class="project-navigation-title">coding-projects</span>
-            <button type="button" class="project-navigation-button" onclick="drone()" aria-label="Next project: Nation Simulation" title="Next project: Nation Simulation">
-                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true">
-                    <path d="M5 12h14"></path>
-                    <path d="m12 5 7 7-7 7"></path>
-                </svg>
-            </button>
+<body id="Body" class="Body">
+    <header class="site-header project-site-header">
+        <div class="site-header-inner">
+            <details class="site-menu">
+                <summary class="menu-trigger">
+                    <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"></path></svg>
+                    <span class="project-current-page">Curler</span>
+                    <svg class="menu-chevron" aria-hidden="true" viewBox="0 0 24 24"><path d="m7 10 5 5 5-5"></path></svg>
+                </summary>
+                <nav class="menu-panel" aria-label="Site pages">
+                    <a href="../../index.html">Home</a>
+                    <a href="../index-codeproj.html">Coding Projects</a>
+                    <a href="../../resume/index-resume.html">Extended Resume</a>
+                    <a href="../../3dDesign/index-design.html">3D Design Portfolio</a>
+                    <a href="../../woodworking/index-wood.html">Woodworking</a>
+                </nav>
+            </details>
+            <nav class="coding-project-switcher" aria-label="Coding project navigation">
+                <a href="../ficlio/index-ficlio.html" aria-label="Previous project: Ficlio" title="Previous project: Ficlio">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5"></path><path d="m12 19-7-7 7-7"></path></svg>
+                </a>
+                <span class="coding-project-switcher-title">Coding Projects</span>
+                <a href="../drone-sim/index-drone.html" aria-label="Next project: Drone Sim" title="Next project: Drone Sim">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
+                </a>
+            </nav>
+            <a class="site-brand" href="../../index.html">JacksonFischer<span>.com</span></a>
         </div>
-        <div style="border-right: solid 1px #2f0e07;"></div>
-        <div id="MenuDropdown" class="Menu-Dropdown" style="position: absolute; top: 48px; left: 0; margin-top: -310px; width: 320px; background-color: transparent;">
-            <div id="Dropdown1" class="Dropdown solid-dropdown">
-                <button class="Page-Select-Button" onclick="home()">
-                    <div style="float: left;">
-                        <svg xmlns="http://www.w3.org/2000/svg" class="Dash" style="stroke: #2f0e07;"><line x1="3" y1="12" x2="21" y2="12"></line></svg>
-                        <a id="Page-Select1" class="Page-Select" style="color: #2f0e07;">Home</a>
-                    </div>
-                </button>
-            </div>
-            <div id="Dropdown2" class="Dropdown solid-dropdown">
-                <button class="Page-Select-Button" onclick="design()">
-                    <div style="float: left;">
-                        <svg xmlns="http://www.w3.org/2000/svg" class="Dash" style="stroke: #2f0e07;"><line x1="3" y1="12" x2="21" y2="12"></line></svg>
-                        <a id="Page-Select2" class="Page-Select" style="color: #2f0e07;">3D Design Portfolio</a>
-                    </div>
-                </button>
-            </div>
-            <div id="Dropdown3" class="Dropdown solid-dropdown">
-                <button class="Page-Select-Button" onclick="woodworking()">
-                    <div style="float: left;">
-                        <svg xmlns="http://www.w3.org/2000/svg" class="Dash" style="stroke: #2f0e07;"><line x1="3" y1="12" x2="21" y2="12"></line></svg>
-                        <a id="Page-Select3" class="Page-Select" style="color: #2f0e07;">Woodworking</a>
-                    </div>
-                </button>
-            </div>
-            <div id="Dropdown4" class="Dropdown solid-dropdown">
-                <button class="Page-Select-Button" onclick="resume()">
-                    <div style="float: left;">
-                        <svg xmlns="http://www.w3.org/2000/svg" class="Dash" style="stroke: #2f0e07;"><line x1="3" y1="12" x2="21" y2="12"></line></svg>
-                        <a id="Page-Select4" class="Page-Select" style="color: #2f0e07;">Extended Resume</a>
-                    </div>
-                </button>
-            </div>
-        </div>
-    </div>
+    </header>
 
     <div class="mainbody">
 
@@ -142,13 +106,15 @@
 
         </div>
 
-    <footer style="background-color: var(--ficlio-header); border-top: solid 1px var(--ficlio-border); padding: 10px 24px; font-size: 13px; color: var(--ficlio-text); display: flex; justify-content: space-between; align-items: center; width: 100%; box-sizing: border-box;">
-      <p style="margin: 0; font-style: italic; color: var(--ficlio-text);">This website was created in part with AI code.</p>
-      <div style="display: flex; gap: 12px; align-items: center;">
-        <span style="font-weight: 500; color: var(--ficlio-text);">JacksonFischer.com</span>
-        <span>•</span>
-        <a href="mailto:jackson@jacksonfischer.com" style="color: inherit; text-decoration: underline;">jackson@jacksonfischer.com</a>
-      </div>
+    <footer class="site-footer">
+        <div class="site-footer-inner">
+            <p class="footer-note">This website was created in part with AI code.</p>
+            <div class="footer-links">
+                <span>JacksonFischer.com</span>
+                <span class="footer-separator" aria-hidden="true">·</span>
+                <a href="mailto:jackson@jacksonfischer.com">jackson@jacksonfischer.com</a>
+            </div>
+        </div>
     </footer>
 
 </body>

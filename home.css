@@ -1,0 +1,103 @@
+.home-page {
+    --page-bg: #151d17;
+    --surface: #202b22;
+    --surface-raised: #2a382c;
+    --header-bg: #19231b;
+    --menu-hover: #273329;
+    --text: #edf1e8;
+    --text-muted: #bac7b8;
+    --accent: #a8cb93;
+    --border: #394b3b;
+    --focus: #c7e2ae;
+}
+
+.home-page .page-shell {
+    width: min(100% - 40px, 760px);
+    padding-top: clamp(48px, 9vw, 88px);
+}
+
+.home-intro {
+    display: flow-root;
+}
+
+.home-intro h1 {
+    margin: 0 0 16px;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(38px, 7vw, 50px);
+    font-weight: 400;
+    letter-spacing: -0.035em;
+    line-height: 1.15;
+}
+
+.home-intro p {
+    max-width: 590px;
+    margin: 0 0 14px;
+    color: var(--text-muted);
+}
+
+.home-email {
+    font-size: 14px;
+}
+
+.home-email a,
+.home-links a {
+    color: var(--text);
+    text-decoration-color: var(--accent);
+    text-underline-offset: 3px;
+}
+
+.home-email a:hover,
+.home-links a:hover {
+    color: var(--accent);
+}
+
+.home-photo {
+    float: right;
+    width: 156px;
+    height: 156px;
+    margin: 4px 0 16px 28px;
+    transform: rotate(1deg);
+    border: 1px solid var(--border);
+    border-radius: 3px;
+    object-fit: cover;
+}
+
+.home-links {
+    clear: both;
+    margin-top: 30px;
+    padding-top: 18px;
+    border-top: 1px solid var(--border);
+}
+
+.home-links p {
+    margin: 0 0 8px;
+    color: var(--text-muted);
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 18px;
+}
+
+.home-links ul {
+    margin: 0;
+    padding-left: 20px;
+    color: var(--accent);
+    line-height: 1.9;
+}
+
+@media (max-width: 600px) {
+    .home-page .page-shell {
+        width: min(100% - 32px, 760px);
+        padding-top: 40px;
+    }
+
+    .home-photo {
+        float: none;
+        display: block;
+        width: 140px;
+        height: 140px;
+        margin: 0 0 24px;
+    }
+
+    .home-links {
+        margin-top: 26px;
+    }
+}
