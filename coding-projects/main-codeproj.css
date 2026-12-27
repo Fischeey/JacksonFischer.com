@@ -238,47 +238,6 @@ svg {
     padding: 112px 16px 120px;
 }
 
-.masthead {
-    position: absolute;
-    bottom: 100%;
-    left: 50%;
-    translate: -50% 0;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 16px;
-    margin-bottom: 28px;
-    pointer-events: none
-}
-
-.logo {
-    --logo-texture: .62;
-    position: relative;
-    width: 76px;
-    aspect-ratio: 159 / 129;
-    -webkit-mask: url(../dia-logo.png) center / contain no-repeat;
-    mask: url(../dia-logo.png) center / contain no-repeat;
-    background: linear-gradient(180deg, #ffffff1a, #ffffff05);
-    -webkit-backdrop-filter: blur(6px) saturate(160%);
-    backdrop-filter: blur(6px) saturate(160%)
-}
-
-.liquid .logo {
-    -webkit-backdrop-filter: url(#liquid-glass) blur(6px) saturate(160%);
-    backdrop-filter: url(#liquid-glass) blur(6px) saturate(160%)
-}
-
-.logo:before {
-    content: "";
-    position: absolute;
-    top: 0;
-    right: 0;
-    bottom: 0;
-    left: 0;
-    background: url(../dia-logo.png) center / contain no-repeat;
-    opacity: var(--logo-texture)
-}
-
 .greeting {
     margin: 0;
     white-space: nowrap;
@@ -595,7 +554,7 @@ svg {
     box-shadow: 0 1px 2px #0003
 }
 
-.Header.glass {
+.site-header.glass {
     position: fixed;
     top: 0;
     left: 0;
@@ -609,38 +568,78 @@ svg {
     background-color: #0a0c14b3;
     box-shadow: 0 12px 40px #00000080, 0 0 0 1px var(--glass-edge)
 }
-.Header.solid-header {
-    position: fixed;
-    top: 0;
-    left: 0;
-    z-index: 10;
-    width: 100%;
-    height: 48px;
-    border-bottom: solid 1px #777777;
-    background-color: #555555;
-    box-shadow: none
+
+.site-header.glass.project-header {
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    padding: 0;
+    border-bottom-color: var(--glass-edge);
 }
-.Dropdown.glass {
-    z-index: 10;
-    border-bottom: solid 1px grey;
+
+.project-header .menu-trigger {
+    border-radius: 6px;
+    color: var(--text);
+}
+
+.project-header .menu-trigger:hover,
+.project-header .site-menu[open] .menu-trigger {
+    border-color: var(--glass-edge);
+    background: var(--chip-hover);
+}
+
+.project-header .menu-trigger:focus-visible,
+.project-header .site-brand:focus-visible,
+.project-header .menu-panel a:focus-visible {
+    outline: 2px solid var(--focus);
+    outline-offset: 4px;
+}
+
+.project-header .menu-panel.glass {
+    z-index: 20;
+    border: 1px solid var(--glass-edge);
     --blur: 16px;
     --tint-a: .12;
     --tint-b: .06;
-    background-color: #0a0c14b3;
-    box-shadow: 0 12px 40px #00000080, 0 0 0 1px var(--glass-edge)
-}
-.Dropdown.solid-dropdown {
-    z-index: 10;
-    border-bottom: solid 1px #777777;
-    background-color: #555555;
-    box-shadow: none
+    background-color: #0a0c14d9;
+    box-shadow: 0 12px 40px #00000080, 0 0 0 1px var(--glass-edge);
 }
 
-.Menu-Dropdown .Page-Select-Button {
-    width: 100%;
+.project-header .menu-panel a {
+    color: var(--text-soft);
 }
 
-.Menu-Dropdown .Page-Select {
+.project-header .menu-panel a:hover {
+    background: var(--chip-hover);
+    color: var(--text);
+}
+
+.project-footer {
     position: relative;
-    top: -3px;
+    z-index: 1;
+    width: 100%;
+    margin-top: auto;
+    box-sizing: border-box;
+    border: 0;
+    background: transparent;
+    color: #fff;
+    text-shadow: 0 1px 8px #000;
+}
+
+.project-footer .site-footer-inner,
+.project-footer .footer-note,
+.project-footer .footer-links {
+    color: #fff;
+    text-shadow: 0 1px 8px #000;
+}
+
+.project-footer .footer-links a,
+.project-footer .footer-links a:hover {
+    color: #fff;
+    text-decoration-color: currentColor;
+    text-underline-offset: 3px;
+}
+
+.project-footer .footer-links a:hover {
+    text-decoration-thickness: 2px;
 }

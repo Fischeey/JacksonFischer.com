@@ -1,3 +1,17 @@
+:root {
+    color-scheme: light;
+    --page-bg: #ede0d4;
+    --surface: #9c6644;
+    --surface-raised: #b08968;
+    --header-bg: #7f5539;
+    --menu-hover: #9c6644;
+    --text: #ede0d4;
+    --text-muted: #e6ccb2;
+    --accent: #d2a679;
+    --border: #b08968;
+    --focus: #fff4e8;
+}
+
 body {
     font-family: sans-serif;
     background: #ede0d4;
@@ -5,7 +19,7 @@ body {
     display: flex;
     flex-direction: column;
     align-items: center;
-    padding: 85px 0 0 0;
+    padding: 0;
     margin: 0;
     gap: 20px;
     box-sizing: border-box;
@@ -29,72 +43,8 @@ html body {
 footer {
     margin-top: auto;
 }
-.Header.solid-header {
-    position: fixed;
-    top: 0;
-    left: 0;
-    z-index: 1000;
-    width: 100%;
-    height: 48px;
-    box-sizing: border-box;
-    --glass-edge: #b08968;
-    border-bottom: solid 1px #b08968;
-    background-color: #7f5539;
-    box-shadow: none;
-}
-.Dropdown.solid-dropdown {
-    z-index: 10;
-    border-bottom: solid 1px #b08968;
-    background-color: #9c6644;
-    box-shadow: none;
-}
-.Menu-Dropdown .Page-Select-Button {
-    width: 100%;
-}
-.Menu-Dropdown .Page-Select {
-    position: relative;
-    top: -3px;
-}
-.project-navigation {
-    display: none;
-}
-.project-navigation-button {
-    display: grid;
-    place-items: center;
-    width: 36px;
-    height: 32px;
-    padding: 0;
-    border: 1px solid #b08968;
-    border-radius: 6px;
-    background: #9c6644;
-    color: #ede0d4;
-    cursor: pointer;
-}
-.project-navigation-button svg {
-    width: 20px;
-    height: 20px;
-    fill: none;
-    stroke: currentColor;
-    stroke-width: 2;
-    stroke-linecap: round;
-    stroke-linejoin: round;
-}
-.project-navigation-title {
-    color: #ede0d4;
-    font-size: 14px;
-    white-space: nowrap;
-}
-@media (min-width: 860px) {
-    .project-navigation {
-        position: absolute;
-        top: 8px;
-        left: 332px;
-        display: flex;
-        align-items: center;
-        gap: 8px;
-    }
-}
 #appLayoutContainer {
+    margin-top: 17px;
     display: flex;
     flex-direction: row;
     gap: 20px;

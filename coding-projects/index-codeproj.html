@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-    <title>Jackson Fischer</title>
+    <title>Coding Projects | Jackson Fischer</title>
     <script>
       // Only Chromium can run an SVG filter inside backdrop-filter; everyone else gets frosted glass.
       if (/Chrome\//.test(navigator.userAgent)) document.documentElement.classList.add("liquid");
@@ -13,56 +13,33 @@
 
     <script type="module" crossorigin src="./main-codeproj.js"></script>
     <link rel="stylesheet" href="/style.css">
+    <link rel="stylesheet" href="../page-template.css">
     <link rel="stylesheet" crossorigin href="./main-codeproj.css">
-    <script src="/main.js"></script>
   </head>
     <body id="Body" class="Body" style="background: var(--bg); color: var(--text);">
     
-      <div id="Header" class="Header glass"> 
-          <button onclick=MenuDropdown() id="Menu-Button" class="Menu-Button" style="border-right: solid 1px var(--glass-edge); width: 320px;"> 
-            <div class="Menu-Dropdown-Button-Div">
-                <svg xmlns="http://www.w3.org/2000/svg" class="Menu-Dropdown-Icon" style="stroke: #ffffff;"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
-                <a class="Current-Page-Text" style="position: absolute; color: #ffffff; top: -3px; left: 64px;">Coding Projects</a>
-             </div>
-        </button>
-        
-        <a class="Website-Title" onclick=home() style="position: absolute; top: -3px; right: 0;">JacksonFischer.com</a> 
-        <div style="border-right: solid 1px var(--glass-edge);"></div>
-        <div id="MenuDropdown" class="Menu-Dropdown" style="position: absolute; top: 48px; left: 0; margin-top: -310px; width: 320px; background-color: transparent;" >
-            <div id="Dropdown1" class="Dropdown glass" style="background-color: #0a0c14ce; border-right: solid 1px var(--glass-edge); border-bottom: solid 1px var(--glass-edge);">
-                <button class="Page-Select-Button" onclick=home()>
-                    <div style="float: left;">
-                        <svg xmlns="http://www.w3.org/2000/svg" class="Dash" style="stroke: #ffffff;"><line x1="3" y1="12" x2="21" y2="12"></line></svg>
-                        <a id="Page-Select1" class="Page-Select" style="color: #ffffff;">Home</a>
-                    </div>
-                </button>
-            </div>
-            <div id="Dropdown2" class="Dropdown glass" style="background-color: #0a0c14ce; border-right: solid 1px var(--glass-edge); border-bottom: solid 1px var(--glass-edge);">
-                <button class="Page-Select-Button" onclick=design()>
-                    <div style="float: left;">
-                        <svg xmlns="http://www.w3.org/2000/svg" class="Dash" style="stroke: #ffffff;"><line x1="3" y1="12" x2="21" y2="12"></line></svg>
-                        <a id="Page-Select2" class="Page-Select" style="color: #ffffff;">3D Design Portfolio</a>
-                    </div>
-                </button>
-            </div>
-            <div id="Dropdown3" class="Dropdown glass" style="background-color: #0a0c14ce; border-right: solid 1px var(--glass-edge); border-bottom: solid 1px var(--glass-edge);">
-                <button class="Page-Select-Button" onclick=woodworking()>
-                    <div style="float: left;">
-                        <svg xmlns="http://www.w3.org/2000/svg" class="Dash" style="stroke: #ffffff;"><line x1="3" y1="12" x2="21" y2="12"></line></svg>
-                        <a id="Page-Select3" class="Page-Select" style="color: #ffffff;">Woodworking</a>
-                    </div>
-                </button>
-            </div>
-            <div id="Dropdown4" class="Dropdown glass" style="background-color: #0a0c14ce; border-right: solid 1px var(--glass-edge); border-bottom: solid 1px var(--glass-edge);border-radius: 0 0 8px 8px;"
-                <button class="Page-Select-Button" onclick=resume()>
-                    <div style="float: left;">
-                        <svg xmlns="http://www.w3.org/2000/svg" class="Dash" style="stroke: #ffffff;"><line x1="3" y1="12" x2="21" y2="12"></line></svg>
-                        <a id="Page-Select4" class="Page-Select" style="color: #ffffff;">Extended Resume</a>
-                    </div>
-                </button>
-            </div>
-        </div> 
-    </div>
+      <header class="site-header glass project-header">
+        <div class="site-header-inner">
+          <details class="site-menu">
+            <summary class="menu-trigger">
+              <svg aria-hidden="true" viewBox="0 0 24 24">
+                <path d="M4 7h16M4 12h16M4 17h16"></path>
+              </svg>
+              <span>Coding Projects</span>
+              <svg class="menu-chevron" aria-hidden="true" viewBox="0 0 24 24">
+                <path d="m7 10 5 5 5-5"></path>
+              </svg>
+            </summary>
+            <nav class="menu-panel glass" aria-label="Site pages">
+              <a href="../index.html">Home</a>
+              <a href="../resume/index-resume.html">Extended Resume</a>
+              <a href="../3dDesign/index-design.html">3D Design Portfolio</a>
+              <a href="../woodworking/index-wood.html">Woodworking</a>
+            </nav>
+          </details>
+          <a class="site-brand" href="../index.html">JacksonFischer<span>.com</span></a>
+        </div>
+      </header>
 
     <canvas aria-hidden="true"></canvas>
 
@@ -76,7 +53,6 @@
     </svg>
 
         <main class="stage">
-      <!-- Dia's mark, cut out of a screenshot (a concept redesign, not affiliated with Dia). -->
       <div class="main-content-box glass">
         <h1 class="greeting">Coding Projects</h1>
 
@@ -148,30 +124,15 @@
       </div>
     </main>
 
-    <footer id="Footer" class="Header glass" style="position: relative; top: auto; bottom: auto; margin-top: auto; border-top: solid 1px var(--glass-edge); border-bottom: none; height: 48px; padding: 0 24px; font-size: 13px; color: #ffffff; display: flex; justify-content: space-between; align-items: center; box-sizing: border-box; z-index: 10;">
-        <p style="margin: 0; font-style: italic; color: rgba(255, 255, 255, 0.8);">This website was created in part with AI code.</p>
-        <div style="display: flex; gap: 12px; align-items: center;">
-            <span style="font-weight: 500; color: #ffffff;">JacksonFischer.com</span>
-            <span>•</span>
-            <a href="mailto:jackson@jacksonfischer.com" style="color: inherit; text-decoration: underline;">jackson@jacksonfischer.com</a>
+    <footer class="site-footer project-footer">
+        <div class="site-footer-inner">
+          <p class="footer-note">This website was created in part with AI code.</p>
+          <div class="footer-links">
+            <span>JacksonFischer.com</span>
+            <span class="footer-separator" aria-hidden="true">·</span>
+            <a href="mailto:jackson@jacksonfischer.com">jackson@jacksonfischer.com</a>
+          </div>
         </div>
     </footer>
-     <script>
-      window.addEventListener('wheel', (e) => {
-        const scrollTop = window.scrollY || document.documentElement.scrollTop;
-        const scrollHeight = document.documentElement.scrollHeight;
-        const clientHeight = window.innerHeight;
-        const maxScroll = scrollHeight - clientHeight;
-
-        // If trying to scroll down past the bottom
-        if (scrollTop >= maxScroll && e.deltaY > 0) {
-          e.preventDefault();
-        }
-        // If trying to scroll up past the top
-        else if (scrollTop <= 0 && e.deltaY < 0) {
-          e.preventDefault();
-        }
-      }, { passive: false });
-    </script>
   </body>
 </html>

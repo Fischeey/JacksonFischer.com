@@ -1,0 +1,40 @@
+.resume-page {
+    --page-bg: #19161e;
+    --surface: #26212d;
+    --surface-raised: #332c3b;
+    --header-bg: #201b26;
+    --menu-hover: #302a38;
+    --text: #f1edf5;
+    --text-muted: #c4bacd;
+    --accent: #c5a6df;
+    --border: #4a4054;
+    --focus: #ddc9f1;
+}
+
+.resume-page .page-shell {
+    width: min(100% - 40px, 760px);
+}
+
+.resume-page .page-intro {
+    margin-bottom: 28px;
+}
+
+.resume-page .resume-message {
+    border-left: 3px solid var(--accent);
+}
+
+.resume-page .resume-message a {
+    color: var(--text);
+    text-decoration-color: var(--accent);
+    text-underline-offset: 3px;
+}
+
+.resume-page .resume-message a:hover {
+    color: var(--accent);
+}
+
+@media (max-width: 600px) {
+    .resume-page .page-shell {
+        width: min(100% - 32px, 760px);
+    }
+}
